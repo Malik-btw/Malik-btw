@@ -1,5 +1,5 @@
-<h1 align="center">yo, I'm Malik 👋</h1>
-<p align="center"><i>fixing things before they break — controllers, pipelines, servers, whatever's next</i></p>
+<h1 align="center">Hello, I'm Malik 👋</h1>
+<p align="center"><i>fixing things before they break - controllers, data pipelines, servers, whatever interests me</i></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/malik-snell/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-malik--snell-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
@@ -10,30 +10,31 @@
 
 ### The short version
 
-I'm a **Computer Systems student at Cal State San Bernardino** studying Systems Administration with a minor in Data Science (Class of 2028). I'm also a **BEST Technical Sales Intern at Johnson Controls** and a mentee at CSUSB's NSA/NSF-backed Center for Cyber and AI.
+I'm a **Computer Systems student at Cal State San Bernardino** studying Computer Systems with a concentration in Systems Administration and a minor in Data Science (Class of 2028). I'm also a **BEST Technical Sales Intern at Johnson Controls** and a mentee at CSUSB's NSA/NSF-backed Center for Cyber and AI.
 
 I like work that lives between software and systems: automating repetitive tasks, cleaning up messy data, understanding why something failed, and making the next failure easier to prevent.
 
 **Long game:** SRE, cloud infrastructure, and platform engineering.<br>
 **Right now:** building, documenting, and shipping projects that move me closer.
 
-### The origin story, because everyone asks
+### The origin story, because recruiters always ask
 
-It started with a broken PS4 controller. YouTube taught me how to repair mine, then I started fixing controllers for other people and turned it into a small hardware-repair hustle from my dorm.
+My journey started with a broken PS4 controller. YouTube taught me how to repair mine, then I started fixing controllers for other people and turned it into a small hardware-repair hustle from my dorm.
 
 That same instinct now pulls me toward infrastructure: take the system apart, understand what is actually failing, fix the root cause, and leave it better documented than I found it. Repair work and reliability engineering feel like the same mindset applied at different scales.
 
+My love for tech stems from a yearning to make a perceivable impact in a work environment. I discovered this about myself while working at Johnson Controls Security Systems Department: each tool, script, and database actively made the sales team's workload more streamlined <- that put a smile on my face!
 ### Selected work at JCI
 
-My internship title says sales. My projects keep drifting toward data automation.
+My internship title says sales. My projects keep drifting toward data automation. Each day, data engineering seems more attractive.
 
-- 🔍 **Prospect-filtering pipeline** — used Python and pandas to narrow a 569-row business dataset to 110 candidates, then refine it to 102 matched prospects for review.
+- 🔍 **Prospect-filtering pipeline** — used Python and pandas to narrow a 569-row business dataset to 110 candidates, then refined it to 102 matched prospects for review.
 - 🗂️ **Vendor Partner Directory** — organized partner contacts in a structured Excel reference with filters and usage instructions for the sales team.
 - 📍 **ZIP code filter tool** — made territory filtering simpler for a nontechnical teammate without requiring them to edit Python or work through raw spreadsheets.
 - 🎨 **Rep territory assignment tool** — assigned and color-coded sales territories to make account ownership easier to interpret.
 - 🚨 **Acquisition research prototype** — exploring a source-backed workflow that checks public information for acquisitions, mergers, and bankruptcies, then routes possible matches for human review.
 
-> These descriptions cover my contributions at a high level and intentionally exclude internal data, customer details, and proprietary processes.
+> These descriptions cover my contributions at a high level and intentionally exclude internal data, customer details, and proprietary processes. Unfortunately, a lot more of my projects are confidential, so I can't post here as of right now.
 
 ### What I'm working on
 
