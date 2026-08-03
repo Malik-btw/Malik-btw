@@ -34,7 +34,7 @@ My internship title says sales. My projects keep drifting toward data automation
 - 🎨 **Rep territory assignment tool** — assigned and color-coded sales territories to make account ownership easier to interpret.
 - 🚨 **Acquisition research prototype** — exploring a source-backed workflow that checks public information for acquisitions, mergers, and bankruptcies, then routes possible matches for human review.
 
-> These descriptions cover my contributions at a high level and intentionally exclude internal data, customer details, and proprietary processes. Unfortunately, a lot more of my projects are confidential, so I can't post here as of right now.
+> These descriptions cover my contributions at a high level and intentionally exclude internal data, customer details, and proprietary processes. Unfortunately, a lot more of my projects are confidential under JCI, so I can't post here as of right now.
 
 ### What I'm working on
 
