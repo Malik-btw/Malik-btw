@@ -1,10 +1,10 @@
 <p align="center">
-  <img width="100%" alt="Malik Snell: Cloud, Infrastructure and Automation" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,100:45475a&height=210&section=header&text=Malik%20Snell&fontSize=48&fontColor=cdd6f4&fontAlignY=36&desc=Cloud%20%2F%20Infrastructure%20%2F%20Automation&descSize=18&descAlignY=60" />
+  <img width="100%" alt="Malik Snell: Cloud Engineering and Data Engineering" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,100:45475a&height=210&section=header&text=Malik%20Snell&fontSize=48&fontColor=cdd6f4&fontAlignY=36&desc=Cloud%20Engineering%20%2F%20Data%20Engineering&descSize=18&descAlignY=60" />
 </p>
 
 <p align="center">
-  <strong>Computer Systems student. Linux learner. Builder of practical automation.</strong><br />
-  Working toward cloud engineering, platform engineering, and site reliability engineering.
+  <strong>Computer Systems student building Python data pipelines and Linux automation.</strong><br />
+  Targeting cloud engineering and data engineering roles.
 </p>
 
 <p align="center">
@@ -19,9 +19,19 @@ I'm Malik, a Computer Systems student at **Cal State San Bernardino**, concentra
 
 I enjoy figuring out why something broke and building tools that make the next person's job easier. That started with repairing a PS4 controller and grew into fixing phones and laptops, writing Python scripts, and learning Linux on a dedicated Mint machine.
 
-During my internship at **Johnson Controls**, I built data tools for a sales team. Seeing coworkers use something I made is what pushed me toward automation and infrastructure.
+During my internship at **Johnson Controls**, I built data tools for a sales team. Seeing coworkers use something I made is what pushed me toward data engineering. I want to build the pipelines that make data useful and the cloud infrastructure that keeps them running.
 
 ## What I build
+
+### 📊 Data automation at Johnson Controls
+
+| Project | What it did |
+| --- | --- |
+| **Prospect-filtering pipeline** | Used Python and pandas to clean and classify 569 business records into 110 candidates, then 102 matched prospects. |
+| **ZIP-code and territory tools** | Filtered accounts, assigned representatives, and produced color-coded outputs that nontechnical coworkers could use. |
+| **Acquisition research prototype** | Flagged potential acquisitions, ownership changes, and bankruptcies from public information for human review. |
+
+*Company projects are described at a high level; internal code and customer data are not published here.*
 
 ### 🐧 [Linux File Organizer](https://github.com/Malik-btw/File-Organizer-Script-MintOS-)
 
@@ -36,16 +46,6 @@ The current revision was developed with substantial AI assistance. I defined the
 A Bash script that opens four Kitty workspaces for failed processes, running processes, project files, and `btop`. It positions windows with `wmctrl` and checks for existing terminals before opening more.
 
 **What I focused on:** making my daily Linux workflow easier to repeat.
-
-### 📊 Data automation at Johnson Controls
-
-| Project | What it did |
-| --- | --- |
-| **Prospect-filtering pipeline** | Used Python and pandas to clean and classify 569 business records into 110 candidates, then 102 matched prospects. |
-| **ZIP-code and territory tools** | Filtered accounts, assigned representatives, and produced color-coded outputs that nontechnical coworkers could use. |
-| **Acquisition research prototype** | Flagged potential acquisitions, ownership changes, and bankruptcies from public information for human review. |
-
-*Company projects are described at a high level; internal code and customer data are not published here.*
 
 ## Tools I use
 
@@ -66,12 +66,48 @@ A Bash script that opens four Kitty workspaces for failed processes, running pro
 
 ## Certifications & technical learning
 
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/user-attachments/assets/b9b80cd5-f4e2-41ff-8baa-9cbf7258214f"><img src="https://github.com/user-attachments/assets/da23aff6-07fa-4c8a-8459-6bef62ba59f4" height="130" alt="Cisco Networking Academy verified Networking Basics badge" /></a><br />
+      <strong>Cisco Networking Basics</strong><br />
+      <sub>Issued November 30, 2026</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/user-attachments/assets/8a96e352-6248-4c5a-8c3b-849d9cdff489"><img src="https://github.com/user-attachments/assets/8a96e352-6248-4c5a-8c3b-849d9cdff489" height="130" alt="Google Cloud Introduction to Generative AI completion badge" /></a><br />
+      <strong>Google Cloud: Introduction to Generative AI</strong><br />
+      <sub>Course completion badge</sub>
+    </td>
+  </tr>
+</table>
+
 | Provider | Completed credentials and training |
 | --- | --- |
-| **Google Cloud** | Data Analytics Certificate, a five-course program; Cloud Computing Fundamentals |
-| **Linux Foundation** | Introduction to Linux (LFS101); Introduction to Kubernetes (LFS158); Introduction to DevOps and Site Reliability Engineering (LFS162); Cybersecurity Essentials (LFC108) |
-| **Cisco Networking Academy** | Networking Basics, verified badge |
-| **Esri** | Spatial Data Science: The New Frontier in Analytics, six-week MOOC |
+| **Google Cloud** | Data Analytics Certificate, a five-course program; Cloud Computing Fundamentals; [Introduction to Generative AI](https://github.com/user-attachments/assets/8a96e352-6248-4c5a-8c3b-849d9cdff489), completion badge |
+| **Linux Foundation** | [Introduction to Linux (LFS101)](https://github.com/user-attachments/assets/c5f56d6c-e14d-4681-9fa2-6d8f12dbc926); [Introduction to Kubernetes (LFS158)](https://github.com/user-attachments/assets/b73206f6-61c0-4ecf-aaeb-2f78cfc5f5b6); [Introduction to DevOps and Site Reliability Engineering (LFS162)](https://github.com/user-attachments/assets/5b1776ff-33ef-45b5-b16c-44146c6008f6); [Cybersecurity Essentials (LFC108)](https://github.com/user-attachments/assets/f5949bb3-2cea-4d0b-b2be-0042b2ff8283) |
+| **Cisco Networking Academy** | [Networking Basics](https://github.com/user-attachments/assets/b9b80cd5-f4e2-41ff-8baa-9cbf7258214f), verified badge |
+| **Esri** | [Spatial Data Science: The New Frontier in Analytics](https://github.com/user-attachments/assets/8c998227-174e-476a-8cb7-549c5e0ace71), six-week MOOC |
+
+<details>
+<summary><strong>View more certificate previews</strong></summary>
+<br />
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="https://github.com/user-attachments/assets/c5f56d6c-e14d-4681-9fa2-6d8f12dbc926"><img src="https://github.com/user-attachments/assets/c5f56d6c-e14d-4681-9fa2-6d8f12dbc926" width="300" alt="Introduction to Linux certificate" /></a><br /><strong>Introduction to Linux</strong></td>
+    <td align="center" width="50%"><a href="https://github.com/user-attachments/assets/b73206f6-61c0-4ecf-aaeb-2f78cfc5f5b6"><img src="https://github.com/user-attachments/assets/b73206f6-61c0-4ecf-aaeb-2f78cfc5f5b6" width="300" alt="Introduction to Kubernetes certificate" /></a><br /><strong>Introduction to Kubernetes</strong></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="https://github.com/user-attachments/assets/f5949bb3-2cea-4d0b-b2be-0042b2ff8283"><img src="https://github.com/user-attachments/assets/f5949bb3-2cea-4d0b-b2be-0042b2ff8283" width="300" alt="Cybersecurity Essentials certificate" /></a><br /><strong>Cybersecurity Essentials</strong></td>
+    <td align="center" width="50%"><a href="https://github.com/user-attachments/assets/8c998227-174e-476a-8cb7-549c5e0ace71"><img src="https://github.com/user-attachments/assets/8c998227-174e-476a-8cb7-549c5e0ace71" width="300" alt="Spatial Data Science certificate" /></a><br /><strong>Spatial Data Science</strong></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><a href="https://github.com/user-attachments/assets/5b1776ff-33ef-45b5-b16c-44146c6008f6"><img src="https://github.com/user-attachments/assets/5b1776ff-33ef-45b5-b16c-44146c6008f6" width="300" alt="Introduction to DevOps and Site Reliability Engineering certificate" /></a><br /><strong>Introduction to DevOps and Site Reliability Engineering</strong></td>
+  </tr>
+</table>
+
+Click a preview or course title to view the full-size certificate.
+
+</details>
 
 **Relevant coursework:** Introduction to Artificial Intelligence, Computer Science II, Introduction to Data Science and Lab, Statistics with Applications, and Discrete Mathematics.  
 **Fall 2026 coursework in progress:** Operating Systems, Systems Administration I, and Digital Logic.  
@@ -79,12 +115,12 @@ A Bash script that opens four Kitty workspaces for failed processes, running pro
 
 ## Where I'm heading
 
-My next projects will connect the pieces I'm learning: a Linux service, a cloud deployment, monitoring, and a repeatable deployment process.
+My next goal is an end-to-end cloud data project: ingest data with Python, validate and transform it, load it into BigQuery, and monitor the pipeline.
 
 - [x] Publish a documented Python automation project
-- [ ] Build and monitor a small Linux service
+- [ ] Build a Python and SQL data pipeline with data-quality checks
 - [ ] Containerize a project with Docker
-- [ ] Deploy a project in Google Cloud
+- [ ] Deploy a pipeline in Google Cloud and load data into BigQuery
 - [ ] Add CI/CD and infrastructure as code
 
 ## GitHub activity
@@ -103,7 +139,7 @@ My next projects will connect the pieces I'm learning: a Linux service, a cloud 
 ---
 
 <p align="center">
-  <strong>Open to Summer 2027 internships in cloud, infrastructure, and automation.</strong><br />
+  <strong>Open to Summer 2027 internships in cloud engineering and data engineering.</strong><br />
   Happy to talk about Linux, troubleshooting, or a small script that saved someone a lot of time.
 </p>
 
