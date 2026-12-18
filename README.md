@@ -26,11 +26,10 @@
 </p>
 
 <details>
-<summary><strong>Read the short story (PS4 controller to data pipelines)</strong></summary>
+<summary><strong>Read the short story (how I got into data &amp; Linux)</strong></summary>
 <br />
-<p>It started with a dead PS4 controller. I cracked it open, figured out why it died, and got it working again. That turned into repairing <strong>30+ student phones and laptops</strong> (iPhone and Google Pixel screens and batteries), daily-driving Linux Mint, and writing scripts whenever a manual task annoyed me twice.</p>
+<p>I like figuring out why systems fail and turning repetitive tasks into scripts. That pulled me into daily-driving Linux Mint, writing Python and Bash utilities whenever a manual task annoyed me twice, and studying Systems Administration alongside Data Science at CSUSB.</p>
 <p>At <strong>Johnson Controls</strong>, I build Python and Excel tools for sales reps across Riverside and San Diego. Seeing coworkers actually use something I built pulled me into data engineering: pull messy records in, catch bad rows early, and keep the cloud bill cheap.</p>
-<p>I also test AI coding tools out in the open. My <a href="https://github.com/Malik-btw/File-Organizer-Script-MintOS-">file organizer</a> started as a deliberate "vibe coding" experiment, then I audited every edge case myself before trusting it with real files.</p>
 </details>
 
 <details>
@@ -43,11 +42,11 @@
   </tr>
   <tr>
     <td width="50%"><strong>Cloud on a student budget</strong><br /><sub>Terraform IaC, least-privilege IAM, and $10 / $25 / $50 cost guards so forgotten resources stay quiet.</sub></td>
-    <td width="50%"><strong>Hardware &amp; right-to-repair</strong><br /><sub>Isolating hardware vs software faults on dead phones and laptops, then explaining the fix plainly.</sub></td>
+    <td width="50%"><strong>Systems &amp; networking</strong><br /><sub>TCP/IP, DNS, SSH, firewall rules, and putting Debian VMs behind a load balancer.</sub></td>
   </tr>
   <tr>
     <td width="50%"><strong>Music &amp; audio analytics</strong><br /><sub>Trained a model on 90,920 Spotify tracks to see how much artist history beats audio vibe.</sub></td>
-    <td width="50%"><strong>Cybersecurity &amp; practical AI</strong><br /><sub>CSUSB Center for Cyber and AI mentee. Mostly curious how systems break and how to harden them.</sub></td>
+    <td width="50%"><strong>Cybersecurity &amp; hardening</strong><br /><sub>CSUSB Center for Cyber and AI mentee. Mostly curious how systems break and how to lock them down.</sub></td>
   </tr>
 </table>
 </details>
@@ -120,7 +119,7 @@
         <ul>
           <li>Hard-link, verify, then unlink original (safe on nearly full drives, no copy-and-delete risk).</li>
           <li>Keeps project folders intact, renames collisions (<code>report (2).pdf</code>), handles <code>.tar.gz</code>, skips symlinks.</li>
-          <li>Flags duplicate files and matching folders via SHA-256, with an honest AI-audit writeup.</li>
+          <li>Flags duplicate files and matching folders using SHA-256 content hashes.</li>
         </ul>
       </details>
     </td>
@@ -302,7 +301,7 @@
 
 <p align="center">
   <strong>Open to Summer 2027 internships in cloud engineering and data engineering.</strong><br />
-  Always happy to talk Linux, broken hardware, or a small script that saved someone an afternoon.
+  Always happy to talk Linux, data pipelines, or a small script that saved someone an afternoon.
 </p>
 
 <p align="center">

@@ -79,10 +79,9 @@
     </text>
 
     <text x="28" y="178" class="line l5">
-      <tspan fill="#89dceb">side_quest </tspan>
+      <tspan fill="#89dceb">focus      </tspan>
       <tspan fill="#585b70">: </tspan>
-      <tspan fill="#cdd6f4">30+ student phones &amp; laptops repaired</tspan>
-      <tspan fill="#a6adc8">  (started with a PS4 controller)</tspan>
+      <tspan fill="#cdd6f4">Data engineering, cloud infra &amp; Linux automation</tspan>
     </text>
 
     <text x="28" y="202" class="line l6">
