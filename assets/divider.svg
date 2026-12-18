@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="16" viewBox="0 0 864 16" role="img" aria-label="Section divider">
+  <defs>
+    <linearGradient id="hairline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#313244" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#45475a" stop-opacity="0.7"/>
+      <stop offset="44%" stop-color="#89b4fa" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#cba6f7" stop-opacity="1"/>
+      <stop offset="56%" stop-color="#89dceb" stop-opacity="0.9"/>
+      <stop offset="82%" stop-color="#45475a" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#313244" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cdd6f4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#cdd6f4" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#cdd6f4" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="line-clip">
+      <rect x="12" y="7" width="840" height="2" rx="1"/>
+    </clipPath>
+  </defs>
+  <style>
+    .beam {
+      animation: sweep 7s ease-in-out infinite;
+    }
+    @keyframes sweep {
+      0%   { transform: translateX(-160px); opacity: 0; }
+      15%  { opacity: 1; }
+      85%  { opacity: 1; }
+      100% { transform: translateX(900px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .beam {
+        animation: none;
+        opacity: 0;
+      }
+    }
+  </style>
+
+  <!-- Gradient hairline -->
+  <rect x="12" y="7.25" width="840" height="1.5" rx="0.75" fill="url(#hairline)"/>
+
+  <!-- Gentle sweeping highlight beam -->
+  <g clip-path="url(#line-clip)">
+    <rect x="0" y="7" width="140" height="2" fill="url(#beam-grad)" class="beam"/>
+  </g>
+
+  <!-- Crisp center diamond -->
+  <polygon points="432,3 437,8 432,13 427,8" fill="#1e1e2e" stroke="#89b4fa" stroke-width="1.3"/>
+</svg>

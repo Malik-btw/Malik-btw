@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="216" viewBox="0 0 864 216" role="img" aria-label="Malik Snell: Cloud Engineering, Data Pipelines, and Linux Automation">
+  <defs>
+    <filter id="card-shadow" x="-5%" y="-10%" width="110%" height="126%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#11111b" flood-opacity="0.55"/>
+    </filter>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11111b"/>
+      <stop offset="52%" stop-color="#181825"/>
+      <stop offset="100%" stop-color="#1e1e2e"/>
+    </linearGradient>
+    <linearGradient id="top-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#89b4fa" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#89b4fa" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#cba6f7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#cdd6f4"/>
+      <stop offset="30%" stop-color="#89b4fa"/>
+      <stop offset="55%" stop-color="#cba6f7"/>
+      <stop offset="78%" stop-color="#89dceb"/>
+      <stop offset="100%" stop-color="#cdd6f4"/>
+    </linearGradient>
+    <radialGradient id="orb-blue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#89b4fa" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#89b4fa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb-mauve" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#cba6f7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#cba6f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb-sky" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#89dceb" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#89dceb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="bg-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#45475a" stroke-width="0.6" stroke-opacity="0.32"/>
+    </pattern>
+    <radialGradient id="grid-fade" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="grid-mask">
+      <rect x="12" y="10" width="840" height="194" fill="url(#grid-fade)"/>
+    </mask>
+    <clipPath id="card-clip">
+      <rect x="12" y="10" width="840" height="194" rx="18"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans {
+      font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .orb1 {
+      animation: drift1 18s ease-in-out infinite alternate;
+      transform-origin: center;
+    }
+    .orb2 {
+      animation: drift2 22s ease-in-out infinite alternate;
+      transform-origin: center;
+    }
+    .orb3 {
+      animation: drift3 20s ease-in-out infinite alternate;
+      transform-origin: center;
+    }
+    .sub-1 {
+      animation: cycle1 15s ease-in-out infinite;
+    }
+    .sub-2 {
+      opacity: 0;
+      animation: cycle2 15s ease-in-out infinite;
+    }
+    .sub-3 {
+      opacity: 0;
+      animation: cycle3 15s ease-in-out infinite;
+    }
+    .pill-dot {
+      animation: softPulse 2.8s ease-in-out infinite;
+    }
+    @keyframes drift1 {
+      0%   { transform: translate(0px, 0px); }
+      100% { transform: translate(38px, 18px); }
+    }
+    @keyframes drift2 {
+      0%   { transform: translate(0px, 0px); }
+      100% { transform: translate(-42px, -16px); }
+    }
+    @keyframes drift3 {
+      0%   { transform: translate(0px, 0px); }
+      100% { transform: translate(-26px, 20px); }
+    }
+    @keyframes cycle1 {
+      0%, 28%   { opacity: 1; transform: translateY(0px); }
+      33%, 95%  { opacity: 0; transform: translateY(-4px); }
+      100%      { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes cycle2 {
+      0%, 30%   { opacity: 0; transform: translateY(4px); }
+      35%, 61%  { opacity: 1; transform: translateY(0px); }
+      66%, 100% { opacity: 0; transform: translateY(-4px); }
+    }
+    @keyframes cycle3 {
+      0%, 63%   { opacity: 0; transform: translateY(4px); }
+      68%, 94%  { opacity: 1; transform: translateY(0px); }
+      99%, 100% { opacity: 0; transform: translateY(-4px); }
+    }
+    @keyframes softPulse {
+      0%, 100% { opacity: 0.65; }
+      50%      { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .orb1, .orb2, .orb3, .pill-dot, .sub-1, .sub-2, .sub-3 {
+        animation: none;
+      }
+      .sub-1 { opacity: 1; transform: none; }
+      .sub-2, .sub-3 { opacity: 0; }
+      .pill-dot { opacity: 1; }
+    }
+  </style>
+
+  <!-- Shadowed card container -->
+  <rect x="12" y="10" width="840" height="194" rx="18" fill="url(#bg-grad)" filter="url(#card-shadow)"/>
+
+  <!-- Clipped aurora mesh & grid -->
+  <g clip-path="url(#card-clip)">
+    <rect x="12" y="10" width="840" height="194" fill="url(#bg-grid)" mask="url(#grid-mask)"/>
+    <circle cx="190" cy="48" r="190" fill="url(#orb-blue)" class="orb1"/>
+    <circle cx="690" cy="175" r="210" fill="url(#orb-mauve)" class="orb2"/>
+    <circle cx="460" cy="24" r="165" fill="url(#orb-sky)" class="orb3"/>
+    <rect x="12" y="10" width="840" height="2" fill="url(#top-sheen)"/>
+  </g>
+
+  <!-- Crisp border -->
+  <rect x="12" y="10" width="840" height="194" rx="18" fill="none" stroke="#313244" stroke-width="1.5"/>
+
+  <!-- Eyebrow -->
+  <g>
+    <text x="432" y="56" text-anchor="middle" fill="#a6adc8" font-size="11.5" letter-spacing="1.8" class="mono">SAN BERNARDINO, CA  ·  CSUSB  ·  EXPECTED MAY 2028</text>
+  </g>
+
+  <!-- Name title with subtle sheen -->
+  <text x="432" y="108" text-anchor="middle" fill="url(#title-grad)" font-size="46" font-weight="800" letter-spacing="-0.8" class="sans">Malik Snell</text>
+
+  <!-- Cycling 3-line subtitle -->
+  <g font-size="14.5" fill="#bac2de" class="sans">
+    <text x="432" y="138" text-anchor="middle" class="sub-1">Cloud Engineering · Data Pipelines · Linux Automation</text>
+    <text x="432" y="138" text-anchor="middle" class="sub-2">Validating messy operational records before dashboards break</text>
+    <text x="432" y="138" text-anchor="middle" class="sub-3">Technology Intern @ San Bernardino County HR / SPARK</text>
+  </g>
+
+  <!-- Status pill -->
+  <g>
+    <rect x="291" y="156" width="282" height="26" rx="13" fill="#181825" fill-opacity="0.92" stroke="#313244" stroke-width="1.2"/>
+    <circle cx="312" cy="169" r="3.6" fill="#a6e3a1" class="pill-dot"/>
+    <text x="441" y="173" text-anchor="middle" fill="#cdd6f4" font-size="11.2" letter-spacing="0.25" class="mono">open to summer 2027 internships</text>
+  </g>
+</svg>

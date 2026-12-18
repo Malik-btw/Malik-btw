@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="106" viewBox="0 0 864 106" role="img" aria-label="Verified project metrics: 90,920 Spotify tracks, 569 to 110 JCI prospects, 10 credentials, and 4 of 7 roadmap milestones complete">
+  <defs>
+    <clipPath id="tile1-clip"><rect x="12" y="10" width="200" height="86" rx="14"/></clipPath>
+    <clipPath id="tile2-clip"><rect x="225" y="10" width="200" height="86" rx="14"/></clipPath>
+    <clipPath id="tile3-clip"><rect x="438" y="10" width="200" height="86" rx="14"/></clipPath>
+    <clipPath id="tile4-clip"><rect x="651" y="10" width="201" height="86" rx="14"/></clipPath>
+    <clipPath id="prog-clip"><rect x="671" y="74" width="92" height="6" rx="3"/></clipPath>
+    <linearGradient id="prog-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f9e2af"/>
+      <stop offset="100%" stop-color="#a6e3a1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans {
+      font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .bar-fill {
+      animation: fillBar 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes fillBar {
+      0%   { transform: translateX(-92px); }
+      100% { transform: translateX(0px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .bar-fill {
+        animation: none;
+        transform: translateX(0px);
+      }
+    }
+  </style>
+
+  <!-- Tile 1: Spotify -->
+  <g>
+    <rect x="12" y="10" width="200" height="86" rx="14" fill="#181825" stroke="#313244" stroke-width="1.4"/>
+    <g clip-path="url(#tile1-clip)">
+      <rect x="12" y="10" width="200" height="3" fill="#a6e3a1"/>
+    </g>
+    <text x="32" y="34" fill="#6c7086" font-size="10.5" letter-spacing="1.2" class="mono">SPOTIFY TRACKS</text>
+    <text x="32" y="64" fill="#a6e3a1" font-size="25" font-weight="800" class="sans">90,920</text>
+    <text x="32" y="82" fill="#a6adc8" font-size="11" class="mono">9.75 MAE · 114 genres</text>
+  </g>
+
+  <!-- Tile 2: JCI -->
+  <g>
+    <rect x="225" y="10" width="200" height="86" rx="14" fill="#181825" stroke="#313244" stroke-width="1.4"/>
+    <g clip-path="url(#tile2-clip)">
+      <rect x="225" y="10" width="200" height="3" fill="#89b4fa"/>
+    </g>
+    <text x="245" y="34" fill="#6c7086" font-size="10.5" letter-spacing="1.2" class="mono">JOHNSON CONTROLS</text>
+    <text x="245" y="64" fill="#89b4fa" font-size="24" font-weight="800" class="sans">569 -&gt; 110</text>
+    <text x="245" y="82" fill="#a6adc8" font-size="11" class="mono">102 matched accounts</text>
+  </g>
+
+  <!-- Tile 3: Credentials -->
+  <g>
+    <rect x="438" y="10" width="200" height="86" rx="14" fill="#181825" stroke="#313244" stroke-width="1.4"/>
+    <g clip-path="url(#tile3-clip)">
+      <rect x="438" y="10" width="200" height="3" fill="#cba6f7"/>
+    </g>
+    <text x="458" y="34" fill="#6c7086" font-size="10.5" letter-spacing="1.2" class="mono">CREDENTIALS</text>
+    <text x="458" y="64" fill="#cba6f7" font-size="25" font-weight="800" class="sans">10</text>
+    <text x="458" y="82" fill="#a6adc8" font-size="11" class="mono">Cisco · LF · GCP · Esri</text>
+  </g>
+
+  <!-- Tile 4: Roadmap -->
+  <g>
+    <rect x="651" y="10" width="201" height="86" rx="14" fill="#181825" stroke="#313244" stroke-width="1.4"/>
+    <g clip-path="url(#tile4-clip)">
+      <rect x="651" y="10" width="201" height="3" fill="#f9e2af"/>
+    </g>
+    <text x="671" y="34" fill="#6c7086" font-size="10.5" letter-spacing="1.2" class="mono">BUILD ROADMAP</text>
+    <text x="671" y="64" fill="#f9e2af" font-size="25" font-weight="800" class="sans">4 / 7</text>
+    <rect x="671" y="74" width="161" height="6" rx="3" fill="#313244"/>
+    <g clip-path="url(#prog-clip)">
+      <rect x="671" y="74" width="92" height="6" fill="url(#prog-grad)" class="bar-fill"/>
+    </g>
+  </g>
+</svg>
