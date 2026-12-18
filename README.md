@@ -62,10 +62,10 @@ A Bronze / Silver / Gold + Quarantine pipeline for hospital, encounter, and clai
 - Builds a dimensional Star Schema (`dim_provider`, `dim_diagnosis`, `dim_date`, `fct_encounters_claims`, `mart_readmission_risk`) in both SQLite/DuckDB and dbt Core.
 - Enforces automated row-count reconciliation (`bronze == valid_silver + quarantined`) plus Terraform IaC tuned for a $100 student voucher (est. `~$6` to `$10/mo`, with a one-command destroy script).
 
-#### GCP Network Load Balancer Deployment *(cloud lab)*
+#### GCP Network Load Balancer Deployment *(cloud lab, 2026)*
 `Google Cloud` · `Compute Engine` · `Debian` · `gcloud` · `SSH`
 
-Deployed 3 Debian Compute Engine VMs behind a Google Cloud network load balancer, configured firewall rules, and verified traffic distribution directly with `curl`.
+Deployed 3 Debian Compute Engine VMs behind a Google Cloud network load balancer, configured firewall rules and permissions, and used `curl` to verify request distribution across all 3 instances.
 
 ---
 
@@ -94,10 +94,15 @@ A preview-first CLI that sorts loose files in `~/Downloads`, leaves existing pro
 
 An Intro to AI project implementing uniform-cost search (`find_route.py`) over weighted city maps using a min-heap priority queue and cycle checks per path. Handles unreachable destinations and same-city queries cleanly. (My `readme.txt` in that repo is still a time capsule from my first month on Linux Mint.)
 
-#### Linux Workspace Automation
-`Bash` · `Kitty` · `wmctrl` · `btop`
+#### Linux Workspace Automation *(2026)*
+`Bash` · `Linux Mint` · `Kitty` · `wmctrl`
 
-A Bash script that spins up 4 Kitty workspaces (failed processes, running processes, project files, and `btop`), places windows with `wmctrl`, and checks for existing terminals before spawning duplicates.
+A Bash script that launches and arranges 4 named Kitty terminal workspaces (failed processes, running processes, project files, and `btop`), detects existing processes to prevent duplicate windows, and controls placement with `wmctrl`.
+
+#### Interactive Data Structure Explorer *(2025)*
+`Python`
+
+An interactive Python tool for storing, inserting, deleting, and traversing up to 200 elements. Tested empty-list and full-capacity edge cases to verify predictable behavior at common failure points.
 
 ---
 
@@ -105,7 +110,7 @@ A Bash script that spins up 4 Kitty workspaces (failed processes, running proces
 
 | Project | What it did |
 | --- | --- |
-| **Prospect-filtering pipeline** | Cleaned, validated, and classified **569** business records with Python and pandas into **110** qualified prospects and **102** matched accounts. |
+| **Prospect-filtering pipeline** | Cleaned, validated, and classified **569** regional business records with Python and pandas into **110** qualified prospects and **102** matched security-sales accounts. |
 | **ZIP-code & territory tools** | Built repeatable Excel and Python tools with automated rep mapping, validation checks, color-coded outputs, and plain-language instructions for nontechnical coworkers. |
 | **CRM & vendor data quality** | Reconciled customer records across Salesforce, Power BI, and Mastermind, and built a centralized vendor partner directory. |
 | **Account-monitoring prototype** | Separated research and audit steps to flag possible acquisitions, ownership changes, and bankruptcy signals from public info for human review. |
