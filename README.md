@@ -24,30 +24,24 @@
   <img src="./assets/telemetry-strip.svg" width="100%" alt="Verified metrics: 90,920 Spotify tracks, 569 to 110 Johnson Controls prospects, 10 credentials, and 4 of 7 roadmap milestones complete" />
 </p>
 
-<table>
-  <tr>
-    <td width="100%">
-      <details>
-        <summary><strong>Interests &amp; technical rabbit holes</strong> <code>6 areas</code><br /><sub>Bad-row defense, Linux Mint automation, student-budget cloud IaC, networking, music data, and security.</sub></summary>
-        <br />
-        <table>
-          <tr>
-            <td width="50%"><strong>Data &amp; bad-row defense</strong><br /><sub>Idempotent runs, SHA-256 manifests, quarantine tables, and SQL checks that isolate bad rows before dashboards break.</sub></td>
-            <td width="50%"><strong>Linux tinkering</strong><br /><sub>Mint, Debian, Ubuntu, Kitty windows managed via <code>xdotool</code>, Bash tooling, and checking <code>btop</code>.</sub></td>
-          </tr>
-          <tr>
-            <td width="50%"><strong>Cloud on a student budget</strong><br /><sub>Terraform IaC, least-privilege IAM, and $10 / $25 / $50 cost guards so idle resources never surprise the bill.</sub></td>
-            <td width="50%"><strong>Systems &amp; networking</strong><br /><sub>TCP/IP, DNS, SSH, firewall rules, and putting Debian VMs behind a load balancer.</sub></td>
-          </tr>
-          <tr>
-            <td width="50%"><strong>Music &amp; audio analytics</strong><br /><sub>Modeled 90,920 Spotify tracks across 114 genres to test how strongly artist history drives popularity.</sub></td>
-            <td width="50%"><strong>Cybersecurity &amp; hardening</strong><br /><sub>CSUSB Center for Cyber and AI mentee, learning how systems fail and how to lock them down.</sub></td>
-          </tr>
-        </table>
-      </details>
-    </td>
-  </tr>
-</table>
+<details>
+  <summary><strong>Interests &amp; technical rabbit holes</strong> <code>6 areas</code><br /><sub>Bad-row defense, Linux Mint automation, student-budget cloud IaC, networking, music data, and security.</sub></summary>
+  <br />
+  <table>
+    <tr>
+      <td width="50%" valign="top"><strong>Data &amp; bad-row defense</strong><br /><sub>Idempotent runs, SHA-256 manifests, quarantine tables, and SQL checks that isolate bad rows before dashboards break.</sub></td>
+      <td width="50%" valign="top"><strong>Linux tinkering</strong><br /><sub>Mint, Debian, Ubuntu, Kitty windows managed via <code>xdotool</code>, Bash tooling, and checking <code>btop</code>.</sub></td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top"><strong>Cloud on a student budget</strong><br /><sub>Terraform IaC, least-privilege IAM, and $10 / $25 / $50 cost guards so idle resources never surprise the bill.</sub></td>
+      <td width="50%" valign="top"><strong>Systems &amp; networking</strong><br /><sub>TCP/IP, DNS, SSH, firewall rules, and putting Debian VMs behind a load balancer.</sub></td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top"><strong>Music &amp; audio analytics</strong><br /><sub>Modeled 90,920 Spotify tracks across 114 genres to test how strongly artist history drives popularity.</sub></td>
+      <td width="50%" valign="top"><strong>Cybersecurity &amp; hardening</strong><br /><sub>CSUSB Center for Cyber and AI mentee, learning how systems fail and how to lock them down.</sub></td>
+    </tr>
+  </table>
+</details>
 
 <p align="center">
   <img src="./assets/divider.svg" width="100%" alt="" />
@@ -166,42 +160,36 @@
 
 <p align="center"><sub>Both Azure healthcare projects are local builds; source repos are not public yet.</sub></p>
 
-<table>
-  <tr>
-    <td width="100%">
-      <details>
-        <summary><strong>More labs, scripts &amp; coursework</strong> <code>4 items</code><br /><sub>GCP load balancer lab, xdotool Kitty workspace launcher, UCS route finder, and Python data structure explorer.</sub></summary>
-        <br />
-        <table>
-          <thead>
-            <tr>
-              <th align="left">Project</th>
-              <th align="left">Summary</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>GCP Network Load Balancer (2026)</strong></td>
-              <td>3 Debian Compute Engine VMs behind a Google Cloud load balancer; configured firewall rules and permissions and checked traffic distribution with <code>curl</code>.</td>
-            </tr>
-            <tr>
-              <td><strong>Linux Workspace Automation (2026)</strong></td>
-              <td>Bash launcher using <code>xdotool</code> to check window titles and open 4 tiled Kitty windows: <code>DEV</code> (<code>~/Projects</code>), <code>MONITOR</code> (<code>btop</code>), <code>SRE</code> (system check incl. failed services), and <code>SHOWCASE</code> (<code>fastfetch</code>).</td>
-            </tr>
-            <tr>
-              <td><a href="https://github.com/Malik-btw/AI-Programming-Project"><strong>AI Route Search</strong></a></td>
-              <td><code>find_route.py</code> using <code>heapq</code> uniform-cost search over weighted maps, including <code>custom_map.txt</code> (52 km Riverside -&gt; Irvine) with cycle and unreachable-city handling.</td>
-            </tr>
-            <tr>
-              <td><strong>Interactive Data Structure Explorer (2025)</strong></td>
-              <td>Menu-driven Python tool supporting up to 200 elements with explicit empty-list and full-capacity checks.</td>
-            </tr>
-          </tbody>
-        </table>
-      </details>
-    </td>
-  </tr>
-</table>
+<details>
+  <summary><strong>More labs, scripts &amp; coursework</strong> <code>4 items</code><br /><sub>GCP load balancer lab, xdotool Kitty workspace launcher, UCS route finder, and Python data structure explorer.</sub></summary>
+  <br />
+  <table>
+    <thead>
+      <tr>
+        <th align="left">Project</th>
+        <th align="left">Summary</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>GCP Network Load Balancer (2026)</strong></td>
+        <td>3 Debian Compute Engine VMs behind a Google Cloud load balancer; configured firewall rules and permissions and checked traffic distribution with <code>curl</code>.</td>
+      </tr>
+      <tr>
+        <td><strong>Linux Workspace Automation (2026)</strong></td>
+        <td>Bash launcher using <code>xdotool</code> to check window titles and open 4 tiled Kitty windows: <code>DEV</code> (<code>~/Projects</code>), <code>MONITOR</code> (<code>btop</code>), <code>SRE</code> (system check incl. failed services), and <code>SHOWCASE</code> (<code>fastfetch</code>).</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/Malik-btw/AI-Programming-Project"><strong>AI Route Search</strong></a></td>
+        <td><code>find_route.py</code> using <code>heapq</code> uniform-cost search over weighted maps, including <code>custom_map.txt</code> (52 km Riverside -&gt; Irvine) with cycle and unreachable-city handling.</td>
+      </tr>
+      <tr>
+        <td><strong>Interactive Data Structure Explorer (2025)</strong></td>
+        <td>Menu-driven Python tool supporting up to 200 elements with explicit empty-list and full-capacity checks.</td>
+      </tr>
+    </tbody>
+  </table>
+</details>
 
 <p align="center">
   <img src="./assets/divider.svg" width="100%" alt="" />
@@ -219,21 +207,15 @@
   </a>
 </p>
 
-<table>
-  <tr>
-    <td width="100%">
-      <details>
-        <summary><strong>Full tool breakdown across data, cloud &amp; systems</strong><br /><sub>Python, DuckDB, dbt Core, scikit-learn, Terraform, Azure, GCP, Linux Mint, xdotool, and networking.</sub></summary>
-        <br />
-        <ul>
-          <li><strong>Data &amp; ML:</strong> Python, pandas, scikit-learn, SQL, DuckDB, SQLite, dbt Core, Excel, Power BI, Tableau, ArcGIS.</li>
-          <li><strong>Cloud &amp; infra:</strong> Google Cloud (Compute Engine, BigQuery, Cloud Storage), Azure (Event Hubs, Functions, ADLS Gen2, Data Factory, Key Vault, SQL), Terraform, Docker, GitHub Actions.</li>
-          <li><strong>Systems &amp; networking:</strong> Linux (Mint, Ubuntu, Debian), Bash, <code>xdotool</code>, Kitty, <code>btop</code>, <code>fastfetch</code>, PowerShell, VirtualBox, TCP/IP, DNS, SSH, firewall rules, load balancing.</li>
-        </ul>
-      </details>
-    </td>
-  </tr>
-</table>
+<details>
+  <summary><strong>Full tool breakdown across data, cloud &amp; systems</strong><br /><sub>Python, DuckDB, dbt Core, scikit-learn, Terraform, Azure, GCP, Linux Mint, xdotool, and networking.</sub></summary>
+  <br />
+  <ul>
+    <li><strong>Data &amp; ML:</strong> Python, pandas, scikit-learn, SQL, DuckDB, SQLite, dbt Core, Excel, Power BI, Tableau, ArcGIS.</li>
+    <li><strong>Cloud &amp; infra:</strong> Google Cloud (Compute Engine, BigQuery, Cloud Storage), Azure (Event Hubs, Functions, ADLS Gen2, Data Factory, Key Vault, SQL), Terraform, Docker, GitHub Actions.</li>
+    <li><strong>Systems &amp; networking:</strong> Linux (Mint, Ubuntu, Debian), Bash, <code>xdotool</code>, Kitty, <code>btop</code>, <code>fastfetch</code>, PowerShell, VirtualBox, TCP/IP, DNS, SSH, firewall rules, load balancing.</li>
+  </ul>
+</details>
 
 <p align="center">
   <img src="./assets/divider.svg" width="100%" alt="" />
@@ -289,49 +271,39 @@
 
 <p><strong>CSUSB Coursework:</strong> Systems Administration I, Operating Systems, Digital Logic, Introduction to Artificial Intelligence, Computer Science II, Introduction to Data Science and Lab, Statistics with Applications, Discrete Mathematics.</p>
 
-<table>
-  <tr>
-    <td width="100%">
-      <details>
-        <summary><strong>Certificate preview images</strong> <code>5 previews</code><br /><sub>Linux Foundation (LFS101, LFS158, LFS162, LFC108) and Esri Spatial Data Science certificates.</sub></summary>
-        <br />
-        <table>
-          <tr>
-            <td align="center" width="50%"><a href="https://github.com/user-attachments/assets/c5f56d6c-e14d-4681-9fa2-6d8f12dbc926"><img src="https://github.com/user-attachments/assets/c5f56d6c-e14d-4681-9fa2-6d8f12dbc926" width="290" alt="Introduction to Linux certificate" /></a><br /><strong>Introduction to Linux</strong></td>
-            <td align="center" width="50%"><a href="https://github.com/user-attachments/assets/b73206f6-61c0-4ecf-aaeb-2f78cfc5f5b6"><img src="https://github.com/user-attachments/assets/b73206f6-61c0-4ecf-aaeb-2f78cfc5f5b6" width="290" alt="Introduction to Kubernetes certificate" /></a><br /><strong>Introduction to Kubernetes</strong></td>
-          </tr>
-          <tr>
-            <td align="center" width="50%"><a href="https://github.com/user-attachments/assets/f5949bb3-2cea-4d0b-b2be-0042b2ff8283"><img src="https://github.com/user-attachments/assets/f5949bb3-2cea-4d0b-b2be-0042b2ff8283" width="290" alt="Cybersecurity Essentials certificate" /></a><br /><strong>Cybersecurity Essentials</strong></td>
-            <td align="center" width="50%"><a href="https://github.com/user-attachments/assets/8c998227-174e-476a-8cb7-549c5e0ace71"><img src="https://github.com/user-attachments/assets/8c998227-174e-476a-8cb7-549c5e0ace71" width="290" alt="Spatial Data Science certificate" /></a><br /><strong>Spatial Data Science</strong></td>
-          </tr>
-          <tr>
-            <td align="center" colspan="2"><a href="https://github.com/user-attachments/assets/5b1776ff-33ef-45b5-b16c-44146c6008f6"><img src="https://github.com/user-attachments/assets/5b1776ff-33ef-45b5-b16c-44146c6008f6" width="290" alt="Introduction to DevOps and Site Reliability Engineering certificate" /></a><br /><strong>Introduction to DevOps and Site Reliability Engineering</strong></td>
-          </tr>
-        </table>
-      </details>
-    </td>
-  </tr>
-</table>
+<details>
+  <summary><strong>Certificate preview images</strong> <code>5 previews</code><br /><sub>Linux Foundation (LFS101, LFS158, LFS162, LFC108) and Esri Spatial Data Science certificates.</sub></summary>
+  <br />
+  <table>
+    <tr>
+      <td align="center" width="50%"><a href="https://github.com/user-attachments/assets/c5f56d6c-e14d-4681-9fa2-6d8f12dbc926"><img src="https://github.com/user-attachments/assets/c5f56d6c-e14d-4681-9fa2-6d8f12dbc926" width="290" alt="Introduction to Linux certificate" /></a><br /><strong>Introduction to Linux</strong></td>
+      <td align="center" width="50%"><a href="https://github.com/user-attachments/assets/b73206f6-61c0-4ecf-aaeb-2f78cfc5f5b6"><img src="https://github.com/user-attachments/assets/b73206f6-61c0-4ecf-aaeb-2f78cfc5f5b6" width="290" alt="Introduction to Kubernetes certificate" /></a><br /><strong>Introduction to Kubernetes</strong></td>
+    </tr>
+    <tr>
+      <td align="center" width="50%"><a href="https://github.com/user-attachments/assets/f5949bb3-2cea-4d0b-b2be-0042b2ff8283"><img src="https://github.com/user-attachments/assets/f5949bb3-2cea-4d0b-b2be-0042b2ff8283" width="290" alt="Cybersecurity Essentials certificate" /></a><br /><strong>Cybersecurity Essentials</strong></td>
+      <td align="center" width="50%"><a href="https://github.com/user-attachments/assets/8c998227-174e-476a-8cb7-549c5e0ace71"><img src="https://github.com/user-attachments/assets/8c998227-174e-476a-8cb7-549c5e0ace71" width="290" alt="Spatial Data Science certificate" /></a><br /><strong>Spatial Data Science</strong></td>
+    </tr>
+    <tr>
+      <td align="center" colspan="2"><a href="https://github.com/user-attachments/assets/5b1776ff-33ef-45b5-b16c-44146c6008f6"><img src="https://github.com/user-attachments/assets/5b1776ff-33ef-45b5-b16c-44146c6008f6" width="290" alt="Introduction to DevOps and Site Reliability Engineering certificate" /></a><br /><strong>Introduction to DevOps and Site Reliability Engineering</strong></td>
+    </tr>
+  </table>
+</details>
 
-<table>
-  <tr>
-    <td width="100%">
-      <details>
-        <summary><strong>Build roadmap: 4 shipped, 3 up next</strong> <code>57% complete</code><br /><sub>Track what is already running locally vs what is deploying publicly next.</sub></summary>
-        <br />
-        <ul>
-          <li>✅ Publish a documented Python automation project (<code>File-Organizer-Script-MintOS-</code>)</li>
-          <li>✅ Build a Python and SQL pipeline with data-quality checks (local, Medallion ELT)</li>
-          <li>✅ Containerize a streaming pipeline with Docker (local, FHIR DLQ)</li>
-          <li>✅ Configure local CI workflows and Terraform IaC templates</li>
-          <li>⬜ Publish both Azure healthcare pipelines to public GitHub repos</li>
-          <li>⬜ Deploy an end-to-end pipeline into Google Cloud and BigQuery</li>
-          <li>⬜ Connect live monitoring alerts to deployed cloud runs</li>
-        </ul>
-      </details>
-    </td>
-  </tr>
-</table>
+<br />
+
+<details>
+  <summary><strong>Build roadmap: 4 shipped, 3 up next</strong> <code>57% complete</code><br /><sub>Track what is already running locally vs what is deploying publicly next.</sub></summary>
+  <br />
+  <ul>
+    <li>✅ Publish a documented Python automation project (<code>File-Organizer-Script-MintOS-</code>)</li>
+    <li>✅ Build a Python and SQL pipeline with data-quality checks (local, Medallion ELT)</li>
+    <li>✅ Containerize a streaming pipeline with Docker (local, FHIR DLQ)</li>
+    <li>✅ Configure local CI workflows and Terraform IaC templates</li>
+    <li>⬜ Publish both Azure healthcare pipelines to public GitHub repos</li>
+    <li>⬜ Deploy an end-to-end pipeline into Google Cloud and BigQuery</li>
+    <li>⬜ Connect live monitoring alerts to deployed cloud runs</li>
+  </ul>
+</details>
 
 <p align="center">
   <img src="./assets/divider.svg" width="100%" alt="" />
