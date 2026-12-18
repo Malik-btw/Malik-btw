@@ -212,9 +212,9 @@
 <p align="center">
   <a href="https://skillicons.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,bash,sqlite,linux,debian,ubuntu,docker,terraform,gcp,azure,git,github&perline=6&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,bash,sqlite,linux,debian,ubuntu,docker,terraform,gcp,azure,git,github&perline=6&theme=light" />
-      <img alt="Tech stack icons: Python, Bash, SQLite, Linux, Debian, Ubuntu, Docker, Terraform, GCP, Azure, Git, GitHub" src="https://skillicons.dev/icons?i=python,bash,sqlite,linux,debian,ubuntu,docker,terraform,gcp,azure,git,github&perline=6&theme=dark" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cbash%2Csqlite%2Clinux%2Cdebian%2Cubuntu%2Cdocker%2Cterraform%2Cgcp%2Cazure%2Cgit%2Cgithub&perline=6&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cbash%2Csqlite%2Clinux%2Cdebian%2Cubuntu%2Cdocker%2Cterraform%2Cgcp%2Cazure%2Cgit%2Cgithub&perline=6&theme=light" />
+      <img alt="Tech stack icons: Python, Bash, SQLite, Linux, Debian, Ubuntu, Docker, Terraform, GCP, Azure, Git, GitHub" src="https://skillicons.dev/icons?i=python%2Cbash%2Csqlite%2Clinux%2Cdebian%2Cubuntu%2Cdocker%2Cterraform%2Cgcp%2Cazure%2Cgit%2Cgithub&perline=6&theme=dark" />
     </picture>
   </a>
 </p>
