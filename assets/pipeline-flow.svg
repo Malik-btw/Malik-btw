@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="864" height="282" viewBox="0 0 864 282" role="img" aria-label="Batch Medallion and Streaming FHIR DLQ data pipeline architecture">
   <defs>
     <filter id="pipe-shadow" x="-5%" y="-8%" width="110%" height="122%">
-      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#11111b" flood-opacity="0.55"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#090d0f" flood-opacity="0.55"/>
     </filter>
     <filter id="pkt-glow" x="-120%" y="-120%" width="340%" height="340%">
       <feGaussianBlur stdDeviation="2.6" result="blur"/>
@@ -11,8 +11,8 @@
       </feMerge>
     </filter>
     <linearGradient id="pipe-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#181825"/>
-      <stop offset="100%" stop-color="#1e1e2e"/>
+      <stop offset="0%" stop-color="#12181b"/>
+      <stop offset="100%" stop-color="#0e1316"/>
     </linearGradient>
   </defs>
   <style>
@@ -57,121 +57,121 @@
 
   <!-- Shadowed card container -->
   <rect x="12" y="10" width="840" height="260" rx="16" fill="url(#pipe-bg)" filter="url(#pipe-shadow)"/>
-  <rect x="12" y="10" width="840" height="260" rx="16" fill="none" stroke="#313244" stroke-width="1.5"/>
+  <rect x="12" y="10" width="840" height="260" rx="16" fill="none" stroke="#212c31" stroke-width="1.5"/>
 
   <!-- Header -->
-  <text x="36" y="38" fill="#cdd6f4" font-size="13.5" font-weight="700" class="sans">Batch (Medallion) + Streaming (FHIR DLQ) Patterns</text>
-  <text x="828" y="38" text-anchor="end" fill="#6c7086" font-size="11" class="mono">idempotent · quarantine-first</text>
-  <line x1="36" y1="50" x2="828" y2="50" stroke="#313244" stroke-width="1"/>
+  <text x="36" y="38" fill="#e8eee9" font-size="13.5" font-weight="700" class="sans">Batch (Medallion) + Streaming (FHIR DLQ) Patterns</text>
+  <text x="828" y="38" text-anchor="end" fill="#697e87" font-size="11" class="mono">idempotent · quarantine-first</text>
+  <line x1="36" y1="50" x2="828" y2="50" stroke="#212c31" stroke-width="1"/>
 
   <!-- Split connector paths (green packets never pass behind Node 3) -->
-  <path d="M 176 142 L 242 142" fill="none" stroke="#89b4fa" stroke-width="2.4" class="dash-flow"/>
-  <path d="M 418 124 C 446 124, 450 98, 478 98" fill="none" stroke="#a6e3a1" stroke-width="2.4" class="dash-flow"/>
-  <path d="M 642 98 L 672 98" fill="none" stroke="#a6e3a1" stroke-width="2.4" class="dash-flow"/>
-  <path d="M 418 160 C 446 160, 450 186, 478 186" fill="none" stroke="#f38ba8" stroke-width="2.4" class="dash-flow"/>
+  <path d="M 176 142 L 242 142" fill="none" stroke="#52d1a0" stroke-width="2.4" class="dash-flow"/>
+  <path d="M 418 124 C 446 124, 450 98, 478 98" fill="none" stroke="#6ee7b7" stroke-width="2.4" class="dash-flow"/>
+  <path d="M 642 98 L 672 98" fill="none" stroke="#6ee7b7" stroke-width="2.4" class="dash-flow"/>
+  <path d="M 418 160 C 446 160, 450 186, 478 186" fill="none" stroke="#e36d70" stroke-width="2.4" class="dash-flow"/>
 
   <!-- Animated packets with soft glow -->
   <g filter="url(#pkt-glow)" class="anim-pkt">
-    <circle r="4.5" fill="#89dceb">
+    <circle r="4.5" fill="#62b6d9">
       <animateMotion dur="1.6s" repeatCount="indefinite" path="M 176 142 L 242 142"/>
     </circle>
-    <circle r="4.5" fill="#f38ba8">
+    <circle r="4.5" fill="#e36d70">
       <animateMotion dur="1.6s" begin="0.8s" repeatCount="indefinite" path="M 176 142 L 242 142"/>
     </circle>
-    <circle r="4.5" fill="#a6e3a1">
+    <circle r="4.5" fill="#6ee7b7">
       <animateMotion dur="1.8s" begin="0.15s" repeatCount="indefinite" path="M 418 124 C 446 124, 450 98, 478 98"/>
     </circle>
-    <circle r="4.5" fill="#a6e3a1">
+    <circle r="4.5" fill="#6ee7b7">
       <animateMotion dur="1.2s" begin="0.5s" repeatCount="indefinite" path="M 642 98 L 672 98"/>
     </circle>
-    <circle r="4.5" fill="#f38ba8">
+    <circle r="4.5" fill="#e36d70">
       <animateMotion dur="1.9s" begin="0.45s" repeatCount="indefinite" path="M 418 160 C 446 160, 450 186, 478 186"/>
     </circle>
   </g>
 
   <!-- Static fallback packets for prefers-reduced-motion -->
   <g class="static-pkt">
-    <circle cx="209" cy="142" r="4.5" fill="#89dceb"/>
-    <circle cx="448" cy="111" r="4.5" fill="#a6e3a1"/>
-    <circle cx="657" cy="98" r="4.5" fill="#a6e3a1"/>
-    <circle cx="448" cy="173" r="4.5" fill="#f38ba8"/>
+    <circle cx="209" cy="142" r="4.5" fill="#62b6d9"/>
+    <circle cx="448" cy="111" r="4.5" fill="#6ee7b7"/>
+    <circle cx="657" cy="98" r="4.5" fill="#6ee7b7"/>
+    <circle cx="448" cy="173" r="4.5" fill="#e36d70"/>
   </g>
 
   <!-- Route labels with generous clearance -->
-  <text x="446" y="88" text-anchor="middle" fill="#a6e3a1" font-size="11" font-weight="600" class="mono">valid</text>
-  <text x="446" y="206" text-anchor="middle" fill="#f38ba8" font-size="11" font-weight="600" class="mono">invalid</text>
+  <text x="446" y="88" text-anchor="middle" fill="#6ee7b7" font-size="11" font-weight="600" class="mono">valid</text>
+  <text x="446" y="206" text-anchor="middle" fill="#e36d70" font-size="11" font-weight="600" class="mono">invalid</text>
 
   <!-- Node 1: Raw Sources -->
   <g>
-    <rect x="36" y="102" width="140" height="80" rx="12" fill="#181825" stroke="#89b4fa" stroke-width="1.6"/>
-    <g transform="translate(97, 114)" fill="none" stroke="#89b4fa" stroke-width="1.5">
+    <rect x="36" y="102" width="140" height="80" rx="12" fill="#12181b" stroke="#52d1a0" stroke-width="1.6"/>
+    <g transform="translate(97, 114)" fill="none" stroke="#52d1a0" stroke-width="1.5">
       <ellipse cx="9" cy="4" rx="8" ry="3"/>
       <path d="M 1 4 V 13 C 1 14.7 4.6 16 9 16 C 13.4 16 17 14.7 17 13 V 4"/>
       <path d="M 1 8.5 C 1 10.2 4.6 11.5 9 11.5 C 13.4 11.5 17 10.2 17 8.5"/>
     </g>
-    <text x="106" y="148" text-anchor="middle" fill="#cdd6f4" font-size="12.5" font-weight="700" class="mono">Raw Sources</text>
-    <text x="106" y="167" text-anchor="middle" fill="#a6adc8" font-size="11" class="mono">CSV · JSON · FHIR</text>
+    <text x="106" y="148" text-anchor="middle" fill="#e8eee9" font-size="12.5" font-weight="700" class="mono">Raw Sources</text>
+    <text x="106" y="167" text-anchor="middle" fill="#9bb0a8" font-size="11" class="mono">CSV · JSON · FHIR</text>
   </g>
 
   <!-- Node 2: Validate & Hash -->
   <g>
-    <rect x="242" y="96" width="176" height="92" rx="12" fill="#181825" stroke="#cba6f7" stroke-width="1.8"/>
-    <g transform="translate(321, 108)" fill="none" stroke="#cba6f7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="242" y="96" width="176" height="92" rx="12" fill="#12181b" stroke="#e5a95c" stroke-width="1.8"/>
+    <g transform="translate(321, 108)" fill="none" stroke="#e5a95c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
       <path d="M 9 1 L 16 4 V 9.5 C 16 13.5 13 16 9 17.5 C 5 16 2 13.5 2 9.5 V 4 Z"/>
       <path d="M 6 9.5 L 8.2 11.7 L 12.5 7.2"/>
     </g>
-    <text x="330" y="144" text-anchor="middle" fill="#cdd6f4" font-size="13" font-weight="700" class="mono">Validate &amp; Hash</text>
-    <text x="330" y="163" text-anchor="middle" fill="#cba6f7" font-size="11" class="mono">SHA-256 + bounds</text>
-    <text x="330" y="178" text-anchor="middle" fill="#a6adc8" font-size="10.8" class="mono">dedup + watermark</text>
+    <text x="330" y="144" text-anchor="middle" fill="#e8eee9" font-size="13" font-weight="700" class="mono">Validate &amp; Hash</text>
+    <text x="330" y="163" text-anchor="middle" fill="#e5a95c" font-size="11" class="mono">SHA-256 + bounds</text>
+    <text x="330" y="178" text-anchor="middle" fill="#9bb0a8" font-size="10.8" class="mono">dedup + watermark</text>
   </g>
 
   <!-- Node 3: Silver & Gold (left edge 478) -->
   <g>
-    <rect x="478" y="64" width="164" height="68" rx="12" fill="#181825" stroke="#a6e3a1" stroke-width="1.6"/>
-    <g transform="translate(551, 73)" fill="none" stroke="#a6e3a1" stroke-width="1.4" stroke-linejoin="round">
+    <rect x="478" y="64" width="164" height="68" rx="12" fill="#12181b" stroke="#6ee7b7" stroke-width="1.6"/>
+    <g transform="translate(551, 73)" fill="none" stroke="#6ee7b7" stroke-width="1.4" stroke-linejoin="round">
       <path d="M 9 2 L 17 6 L 9 10 L 1 6 Z"/>
       <path d="M 1 10 L 9 14 L 17 10"/>
     </g>
-    <text x="560" y="102" text-anchor="middle" fill="#a6e3a1" font-size="12.5" font-weight="700" class="mono">Silver &amp; Gold</text>
-    <text x="560" y="120" text-anchor="middle" fill="#a6adc8" font-size="11" class="mono">DuckDB · dbt · SQLite</text>
+    <text x="560" y="102" text-anchor="middle" fill="#6ee7b7" font-size="12.5" font-weight="700" class="mono">Silver &amp; Gold</text>
+    <text x="560" y="120" text-anchor="middle" fill="#9bb0a8" font-size="11" class="mono">DuckDB · dbt · SQLite</text>
   </g>
 
   <!-- Node 4: Marts & Alerts -->
   <g>
-    <rect x="672" y="64" width="156" height="68" rx="12" fill="#181825" stroke="#f9e2af" stroke-width="1.6"/>
-    <g transform="translate(741, 73)" fill="none" stroke="#f9e2af" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="672" y="64" width="156" height="68" rx="12" fill="#12181b" stroke="#f0c97a" stroke-width="1.6"/>
+    <g transform="translate(741, 73)" fill="none" stroke="#f0c97a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
       <path d="M 2 9 H 5.5 L 7.5 4 L 10.5 13 L 12.5 9 H 16"/>
     </g>
-    <circle cx="814" cy="78" r="3.6" fill="#f9e2af" class="alert-dot"/>
-    <text x="750" y="102" text-anchor="middle" fill="#f9e2af" font-size="12.5" font-weight="700" class="mono">Marts &amp; Alerts</text>
-    <text x="750" y="120" text-anchor="middle" fill="#a6adc8" font-size="11" class="mono">5m windows · SIRS</text>
+    <circle cx="814" cy="78" r="3.6" fill="#f0c97a" class="alert-dot"/>
+    <text x="750" y="102" text-anchor="middle" fill="#f0c97a" font-size="12.5" font-weight="700" class="mono">Marts &amp; Alerts</text>
+    <text x="750" y="120" text-anchor="middle" fill="#9bb0a8" font-size="11" class="mono">5m windows · SIRS</text>
   </g>
 
   <!-- Node 5: Quarantine / DLQ (left edge aligned at 478, right edge aligned at 828) -->
   <g>
-    <rect x="478" y="152" width="350" height="68" rx="12" fill="#181825" stroke="#f38ba8" stroke-width="1.6"/>
-    <g transform="translate(500, 177)" fill="none" stroke="#f38ba8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="478" y="152" width="350" height="68" rx="12" fill="#12181b" stroke="#e36d70" stroke-width="1.6"/>
+    <g transform="translate(500, 177)" fill="none" stroke="#e36d70" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <path d="M 9 1.5 L 17 15.5 H 1 Z"/>
       <line x1="9" y1="6.5" x2="9" y2="10.8"/>
-      <circle cx="9" cy="13.2" r="0.7" fill="#f38ba8"/>
+      <circle cx="9" cy="13.2" r="0.7" fill="#e36d70"/>
     </g>
-    <text x="530" y="181" fill="#f38ba8" font-size="13" font-weight="700" class="mono">Quarantine / DLQ</text>
-    <text x="530" y="201" fill="#a6adc8" font-size="10.8" class="mono">raw payload kept · spo2=108.5% / late event</text>
+    <text x="530" y="181" fill="#e36d70" font-size="13" font-weight="700" class="mono">Quarantine / DLQ</text>
+    <text x="530" y="201" fill="#9bb0a8" font-size="10.8" class="mono">raw payload kept · spo2=108.5% / late event</text>
   </g>
 
   <!-- Bottom legend -->
-  <line x1="36" y1="236" x2="828" y2="236" stroke="#313244" stroke-width="1"/>
-  <g font-size="11" fill="#a6adc8" class="mono">
-    <circle cx="44" cy="253" r="3.5" fill="#89b4fa"/>
+  <line x1="36" y1="236" x2="828" y2="236" stroke="#212c31" stroke-width="1"/>
+  <g font-size="11" fill="#9bb0a8" class="mono">
+    <circle cx="44" cy="253" r="3.5" fill="#52d1a0"/>
     <text x="55" y="256.5">Ingest &amp; checksum</text>
 
-    <circle cx="212" cy="253" r="3.5" fill="#a6e3a1"/>
+    <circle cx="212" cy="253" r="3.5" fill="#6ee7b7"/>
     <text x="223" y="256.5">Batch: 16 gates / 48 dbt tests</text>
 
-    <circle cx="468" cy="253" r="3.5" fill="#f9e2af"/>
+    <circle cx="468" cy="253" r="3.5" fill="#f0c97a"/>
     <text x="479" y="256.5">Stream: 38 -&gt; 30 valid, 12 alerts</text>
 
-    <circle cx="712" cy="253" r="3.5" fill="#f38ba8"/>
+    <circle cx="712" cy="253" r="3.5" fill="#e36d70"/>
     <text x="723" y="256.5">6 DLQ isolated</text>
   </g>
 </svg>

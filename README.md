@@ -3,17 +3,17 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/malik-snell/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-89b4fa?style=for-the-badge&labelColor=1e1e2e" /></a>
-  <a href="mailto:Malik.snell2006@gmail.com"><img alt="Email Malik" src="https://img.shields.io/badge/Email-Say_hi-cba6f7?style=for-the-badge&labelColor=1e1e2e&logo=gmail&logoColor=cdd6f4" /></a>
-  <a href="https://github.com/Malik-btw?tab=repositories"><img alt="Browse my repositories" src="https://img.shields.io/badge/GitHub-Repos-a6e3a1?style=for-the-badge&labelColor=1e1e2e&logo=github&logoColor=cdd6f4" /></a>
+  <a href="https://www.linkedin.com/in/malik-snell/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-52d1a0?style=for-the-badge&labelColor=0e1316" /></a>
+  <a href="mailto:Malik.snell2006@gmail.com"><img alt="Email Malik" src="https://img.shields.io/badge/Email-Say_hi-e5a95c?style=for-the-badge&labelColor=0e1316&logo=gmail&logoColor=e8eee9" /></a>
+  <a href="https://github.com/Malik-btw?tab=repositories"><img alt="Browse my repositories" src="https://img.shields.io/badge/GitHub-Repos-6ee7b7?style=for-the-badge&labelColor=0e1316&logo=github&logoColor=e8eee9" /></a>
 </p>
 
 <p align="center">
-  <a href="#experience"><img alt="Jump to experience" src="https://img.shields.io/badge/Jump_to-Experience-89b4fa?style=flat-square&labelColor=1e1e2e" /></a>
-  <a href="#projects"><img alt="Jump to projects" src="https://img.shields.io/badge/Jump_to-Projects-f9e2af?style=flat-square&labelColor=1e1e2e" /></a>
-  <a href="#stack"><img alt="Jump to stack" src="https://img.shields.io/badge/Jump_to-Stack-89dceb?style=flat-square&labelColor=1e1e2e" /></a>
-  <a href="#certs"><img alt="Jump to certs" src="https://img.shields.io/badge/Jump_to-Certs-fab387?style=flat-square&labelColor=1e1e2e" /></a>
-  <a href="#activity"><img alt="Jump to stats" src="https://img.shields.io/badge/Jump_to-Stats-f38ba8?style=flat-square&labelColor=1e1e2e" /></a>
+  <a href="#experience"><img alt="Jump to experience" src="https://img.shields.io/badge/Jump_to-Experience-52d1a0?style=flat-square&labelColor=0e1316" /></a>
+  <a href="#projects"><img alt="Jump to projects" src="https://img.shields.io/badge/Jump_to-Projects-f0c97a?style=flat-square&labelColor=0e1316" /></a>
+  <a href="#stack"><img alt="Jump to stack" src="https://img.shields.io/badge/Jump_to-Stack-62b6d9?style=flat-square&labelColor=0e1316" /></a>
+  <a href="#certs"><img alt="Jump to certs" src="https://img.shields.io/badge/Jump_to-Certs-e08e55?style=flat-square&labelColor=0e1316" /></a>
+  <a href="#activity"><img alt="Jump to stats" src="https://img.shields.io/badge/Jump_to-Stats-e36d70?style=flat-square&labelColor=0e1316" /></a>
 </p>
 
 <p align="center">
@@ -58,7 +58,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img alt="Current role" src="https://img.shields.io/badge/CURRENT-ROLE-a6e3a1?style=flat-square&labelColor=1e1e2e" /><br /><br />
+      <img alt="Current role" src="https://img.shields.io/badge/CURRENT-ROLE-6ee7b7?style=flat-square&labelColor=0e1316" /><br /><br />
       <strong>Technology Intern</strong><br />
       <sub>San Bernardino County HR Department, SPARK Program · Jun 2026 - Present</sub><br /><br />
       <ul>
@@ -67,7 +67,7 @@
       </ul>
     </td>
     <td width="50%" valign="top">
-      <img alt="Past role" src="https://img.shields.io/badge/PAST-ROLE-89b4fa?style=flat-square&labelColor=1e1e2e" /><br /><br />
+      <img alt="Past role" src="https://img.shields.io/badge/PAST-ROLE-52d1a0?style=flat-square&labelColor=0e1316" /><br /><br />
       <strong>Technical Sales Intern, Data Automation &amp; Sales Operations</strong><br />
       <sub>Johnson Controls · Jun 2026 - Oct 2026 · Hybrid · Riverside &amp; San Diego territories</sub><br /><br />
       <ul>
@@ -95,8 +95,8 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Malik-btw/spotify-popularity-predictive-model"><strong>Spotify Track Popularity Predictor</strong></a><br />
-      <img alt="Public repo" src="https://img.shields.io/badge/repo-public-a6e3a1?style=flat-square&labelColor=1e1e2e" />
-      <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-f9e2af?style=flat-square&labelColor=1e1e2e" /><br /><br />
+      <img alt="Public repo" src="https://img.shields.io/badge/repo-public-6ee7b7?style=flat-square&labelColor=0e1316" />
+      <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-f0c97a?style=flat-square&labelColor=0e1316" /><br /><br />
       <strong>9.75 MAE vs 18.88 baseline · 15.54 RMSE vs 22.26 · R² 0.513 · 90,920 tracks</strong><br />
       <sub>Predicts 0 to 100 track popularity scores across 114 genres without song ID leakage.</sub>
       <br /><br />
@@ -111,8 +111,8 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Malik-btw/File-Organizer-Script-MintOS-"><strong>Linux File Organizer</strong></a><br />
-      <img alt="Public repo" src="https://img.shields.io/badge/repo-public-a6e3a1?style=flat-square&labelColor=1e1e2e" />
-      <img alt="SHA-256" src="https://img.shields.io/badge/SHA--256-89dceb?style=flat-square&labelColor=1e1e2e" /><br /><br />
+      <img alt="Public repo" src="https://img.shields.io/badge/repo-public-6ee7b7?style=flat-square&labelColor=0e1316" />
+      <img alt="SHA-256" src="https://img.shields.io/badge/SHA--256-62b6d9?style=flat-square&labelColor=0e1316" /><br /><br />
       <strong>61 extensions · hard-link safe · SHA-256 dedup</strong><br />
       <sub>Preview-first Python stdlib CLI that organizes <code>~/Downloads</code> safely on Linux Mint.</sub>
       <br /><br />
@@ -129,9 +129,9 @@
   <tr>
     <td width="50%" valign="top">
       <strong>Azure FHIR Streaming &amp; DLQ</strong><br />
-      <img alt="Local build" src="https://img.shields.io/badge/status-local_(not_public_yet)-f9e2af?style=flat-square&labelColor=1e1e2e" />
-      <img alt="Python" src="https://img.shields.io/badge/Python-89b4fa?style=flat-square&labelColor=1e1e2e" />
-      <img alt="Terraform" src="https://img.shields.io/badge/Terraform-cba6f7?style=flat-square&labelColor=1e1e2e" /><br /><br />
+      <img alt="Local build" src="https://img.shields.io/badge/status-local_(not_public_yet)-f0c97a?style=flat-square&labelColor=0e1316" />
+      <img alt="Python" src="https://img.shields.io/badge/Python-52d1a0?style=flat-square&labelColor=0e1316" />
+      <img alt="Terraform" src="https://img.shields.io/badge/Terraform-e5a95c?style=flat-square&labelColor=0e1316" /><br /><br />
       <strong>38-&gt;30 valid, 6 DLQ, 12 alerts (seed 42)</strong><br />
       <sub>Local-first bedside telemetry engine with a Dead-Letter Queue and clinical alerting.</sub>
       <br /><br />
@@ -146,9 +146,9 @@
     </td>
     <td width="50%" valign="top">
       <strong>Azure Healthcare Medallion ELT</strong><br />
-      <img alt="Local build" src="https://img.shields.io/badge/status-local_(not_public_yet)-f9e2af?style=flat-square&labelColor=1e1e2e" />
-      <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-a6e3a1?style=flat-square&labelColor=1e1e2e" />
-      <img alt="dbt" src="https://img.shields.io/badge/dbt-fab387?style=flat-square&labelColor=1e1e2e" /><br /><br />
+      <img alt="Local build" src="https://img.shields.io/badge/status-local_(not_public_yet)-f0c97a?style=flat-square&labelColor=0e1316" />
+      <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-6ee7b7?style=flat-square&labelColor=0e1316" />
+      <img alt="dbt" src="https://img.shields.io/badge/dbt-e08e55?style=flat-square&labelColor=0e1316" /><br /><br />
       <strong>16 quality gates · 48 dbt tests · ~$6-$10/mo est.</strong><br />
       <sub>Bronze / Silver / Gold + Quarantine pipeline with SHA-256 idempotency.</sub>
       <br /><br />
@@ -347,7 +347,7 @@
 
 <p align="center">
   <a href="https://github.com/Malik-btw?tab=overview">
-    <img width="49%" alt="Malik-btw GitHub streak stats" src="https://streak-stats.demolab.com?user=Malik-btw&theme=catppuccin-mocha&hide_border=true" />
+    <img width="49%" alt="Malik-btw GitHub streak stats" src="https://streak-stats.demolab.com?user=Malik-btw&hide_border=true&background=0E1316&ring=52D1A0&fire=E5A95C&currStreakLabel=52D1A0&sideLabels=E8EEE9&currStreakNum=E8EEE9&sideNums=E8EEE9&dates=9BB0A8&stroke=212C31" />
   </a>
   <a href="https://github.com/Malik-btw?tab=repositories">
     <img width="49%" alt="Languages across public repositories" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Malik-btw&theme=transparent" />
