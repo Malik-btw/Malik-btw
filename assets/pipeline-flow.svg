@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220" role="img" aria-label="Animated data pipeline diagram showing validation, clean Star Schema path, and quarantine DLQ path">
+  <style>
+    .mono {
+      font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .dash-flow {
+      stroke-dasharray: 6 6;
+      animation: march 1.4s linear infinite;
+    }
+    .node-pulse {
+      animation: halo 2.8s ease-in-out infinite;
+    }
+    @keyframes march {
+      to { stroke-dashoffset: -24; }
+    }
+    @keyframes halo {
+      0%, 100% { stroke-opacity: 0.45; }
+      50% { stroke-opacity: 0.95; }
+    }
+  </style>
+
+  <!-- Background card -->
+  <rect x="2" y="2" width="836" height="216" rx="14" fill="#1e1e2e" stroke="#313244" stroke-width="2"/>
+  <text x="26" y="29" fill="#a6adc8" font-size="12" class="mono">HOW MY PIPELINES HANDLE REAL DATA (NO BAD ROWS IN THE WAREHOUSE)</text>
+
+  <!-- Pipe paths -->
+  <path id="p-in" d="M 162 110 L 236 110" fill="none" stroke="#89b4fa" stroke-width="2.5" class="dash-flow"/>
+  <path id="p-clean" d="M 402 96 C 438 96, 444 74, 480 74 L 642 74" fill="none" stroke="#a6e3a1" stroke-width="2.5" class="dash-flow"/>
+  <path id="p-bad" d="M 402 124 C 438 124, 444 162, 480 162 L 546 162" fill="none" stroke="#f38ba8" stroke-width="2.5" class="dash-flow"/>
+
+  <!-- Moving data packets (clean + bad) -->
+  <circle r="5" fill="#89dceb">
+    <animateMotion dur="1.8s" repeatCount="indefinite" path="M 162 110 L 236 110"/>
+  </circle>
+  <circle r="5" fill="#f38ba8">
+    <animateMotion dur="1.8s" begin="0.9s" repeatCount="indefinite" path="M 162 110 L 236 110"/>
+  </circle>
+
+  <circle r="5" fill="#a6e3a1">
+    <animateMotion dur="2.9s" begin="0.2s" repeatCount="indefinite" path="M 402 96 C 438 96, 444 74, 480 74 L 668 74"/>
+  </circle>
+  <circle r="5" fill="#a6e3a1">
+    <animateMotion dur="2.9s" begin="1.65s" repeatCount="indefinite" path="M 402 96 C 438 96, 444 74, 480 74 L 668 74"/>
+  </circle>
+
+  <circle r="5" fill="#f38ba8">
+    <animateMotion dur="2.4s" begin="0.6s" repeatCount="indefinite" path="M 402 124 C 438 124, 444 162, 480 162 L 546 162"/>
+  </circle>
+
+  <!-- Nodes -->
+  <!-- 1: Raw Input -->
+  <rect x="26" y="76" width="136" height="68" rx="10" fill="#181825" stroke="#89b4fa" stroke-width="1.8"/>
+  <text x="94" y="103" text-anchor="middle" fill="#cdd6f4" font-size="13" font-weight="700" class="mono">Raw Events</text>
+  <text x="94" y="123" text-anchor="middle" fill="#a6adc8" font-size="11" class="mono">CSV / JSON / FHIR</text>
+
+  <!-- 2: Validate & Hash -->
+  <rect x="236" y="68" width="166" height="84" rx="10" fill="#181825" stroke="#cba6f7" stroke-width="2" class="node-pulse"/>
+  <text x="319" y="96" text-anchor="middle" fill="#cdd6f4" font-size="13" font-weight="700" class="mono">Validate &amp; Hash</text>
+  <text x="319" y="116" text-anchor="middle" fill="#cba6f7" font-size="11" class="mono">SHA-256 + bounds</text>
+  <text x="319" y="134" text-anchor="middle" fill="#a6adc8" font-size="10.5" class="mono">dedup + watermark</text>
+
+  <!-- 3: Silver / Gold Star Schema -->
+  <rect x="480" y="46" width="162" height="56" rx="10" fill="#181825" stroke="#a6e3a1" stroke-width="1.8"/>
+  <text x="561" y="70" text-anchor="middle" fill="#a6e3a1" font-size="12.5" font-weight="700" class="mono">Silver &amp; Gold</text>
+  <text x="561" y="88" text-anchor="middle" fill="#a6adc8" font-size="10.5" class="mono">DuckDB / dbt / SQLite</text>
+
+  <!-- 4: Alerts & Marts -->
+  <rect x="668" y="46" width="146" height="56" rx="10" fill="#181825" stroke="#f9e2af" stroke-width="1.8"/>
+  <text x="741" y="70" text-anchor="middle" fill="#f9e2af" font-size="12.5" font-weight="700" class="mono">Marts &amp; Alerts</text>
+  <text x="741" y="88" text-anchor="middle" fill="#a6adc8" font-size="10.5" class="mono">5m windows / risk</text>
+  <!-- Connector from Silver&Gold to Marts -->
+  <path d="M 642 74 L 668 74" fill="none" stroke="#a6e3a1" stroke-width="2.5" class="dash-flow"/>
+  <circle cx="801" cy="60" r="3.5" fill="#f9e2af" class="node-pulse">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- 5: Quarantine / DLQ -->
+  <rect x="546" y="134" width="268" height="56" rx="10" fill="#181825" stroke="#f38ba8" stroke-width="1.8"/>
+  <text x="680" y="158" text-anchor="middle" fill="#f38ba8" font-size="12.5" font-weight="700" class="mono">Quarantine / DLQ</text>
+  <text x="680" y="176" text-anchor="middle" fill="#a6adc8" font-size="10.5" class="mono">e.g. spo2=108.5% or late event</text>
+
+  <!-- Tiny status legend -->
+  <text x="415" y="64" fill="#a6e3a1" font-size="10" class="mono">valid</text>
+  <text x="416" y="156" fill="#f38ba8" font-size="10" class="mono">invalid</text>
+</svg>
