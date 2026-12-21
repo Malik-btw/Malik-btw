@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/telemetry-strip.svg" width="100%" alt="Verified metrics: 90,920 Spotify tracks, 569 to 110 Johnson Controls prospects, 10 credentials, and 4 of 7 roadmap milestones complete" />
+  <img src="./assets/telemetry-strip.svg" width="100%" alt="Verified metrics: 90,920 Spotify tracks, 569 to 110 Johnson Controls prospects, 10 credentials, and 5 of 7 roadmap milestones complete" />
 </p>
 
 <details>
@@ -122,43 +122,43 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>Azure FHIR Streaming &amp; DLQ</strong><br />
-      <img alt="Local build" src="https://img.shields.io/badge/status-local_(not_public_yet)-f0c97a?style=flat-square&labelColor=0e1316" />
-      <img alt="Python" src="https://img.shields.io/badge/Python-52d1a0?style=flat-square&labelColor=0e1316" />
+      <a href="https://github.com/Malik-btw/azure-er-vitals-monitor"><strong>Azure ER Vitals Monitor</strong></a><br />
+      <img alt="Verified live on Azure" src="https://img.shields.io/badge/Azure-verified_live-6ee7b7?style=flat-square&labelColor=0e1316" />
+      <img alt="Real-time" src="https://img.shields.io/badge/Real--Time-52d1a0?style=flat-square&labelColor=0e1316" />
       <img alt="Terraform" src="https://img.shields.io/badge/Terraform-e5a95c?style=flat-square&labelColor=0e1316" /><br /><br />
-      <strong>38-&gt;30 valid, 6 DLQ, 12 alerts (seed 42)</strong><br />
-      <sub>Local-first bedside telemetry engine with a Dead-Letter Queue and clinical alerting.</sub>
+      <strong>38 -&gt; 30 valid, 6 DLQ, 12 ER alerts in 3.64s</strong><br />
+      <sub>Real-time ER triage pipeline: flags bedside emergencies and isolates broken or late sensor readings without crashing.</sub>
       <br /><br />
       <details>
-        <summary><strong>Validation, state &amp; Terraform guards</strong></summary>
+        <summary><strong>Live Azure proof &amp; cloud fixes</strong></summary>
         <ul>
-          <li>Routes impossible vitals (such as <code>spo2_pct=108.5%</code>) and expired late events to <code>dlq_events.jsonl</code>.</li>
-          <li>4-table SQLite state for dedup and watermarks, 5-min tumbling windows, and <code>SIRS_RISK</code> alerts.</li>
-          <li>Docker, CI workflow configured locally, and Terraform budget alerts at $10 / $25 / $50 (10% / 25% / 50% of $100 cap).</li>
+          <li>Event Hubs + Flex Consumption Function App (<code>FC1</code>, Python 3.12, Managed Identity) writing <code>archive/</code> and <code>dlq/</code> to ADLS Gen2.</li>
+          <li>Caught and fixed 3 real cloud bugs live: <code>Y1</code> quota -&gt; <code>FC1</code>, worker union type error, and raw <code>STRING</code> trigger + ADLS <code>overwrite=True</code>.</li>
+          <li>532 requests, 0 server errors, KQL spike alert, and $10 / $25 / $50 budget guards; torn down to $0/day after screenshots.</li>
         </ul>
       </details>
     </td>
     <td width="50%" valign="top">
-      <strong>Azure Healthcare Medallion ELT</strong><br />
-      <img alt="Local build" src="https://img.shields.io/badge/status-local_(not_public_yet)-f0c97a?style=flat-square&labelColor=0e1316" />
-      <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-6ee7b7?style=flat-square&labelColor=0e1316" />
-      <img alt="dbt" src="https://img.shields.io/badge/dbt-e08e55?style=flat-square&labelColor=0e1316" /><br /><br />
-      <strong>16 quality gates · 48 dbt tests · ~$6-$10/mo est.</strong><br />
-      <sub>Bronze / Silver / Gold + Quarantine pipeline with SHA-256 idempotency.</sub>
+      <a href="https://github.com/Malik-btw/azure-hospital-readmission-analytics"><strong>Azure Hospital Readmission Analytics</strong></a><br />
+      <img alt="Verified live on Azure" src="https://img.shields.io/badge/Azure-verified_live-6ee7b7?style=flat-square&labelColor=0e1316" />
+      <img alt="Nightly batch" src="https://img.shields.io/badge/Nightly_Batch-e5a95c?style=flat-square&labelColor=0e1316" />
+      <img alt="dbt Core" src="https://img.shields.io/badge/DuckDB_+_dbt-e08e55?style=flat-square&labelColor=0e1316" /><br /><br />
+      <strong>16 quality gates · 48 dbt tests · $0.49/$100 live spend</strong><br />
+      <sub>Nightly hospital back office: cleans raw visit and billing spreadsheets, quarantines bad rows, and scores 30-day readmission risk.</sub>
       <br /><br />
       <details>
-        <summary><strong>Layers, reconciliation &amp; IaC</strong></summary>
+        <summary><strong>Layers, reconciliation &amp; live proof</strong></summary>
         <ul>
-          <li>Skips duplicate re-runs via SHA-256 checksums recorded in <code>_manifest.json</code>.</li>
-          <li>Separates bad rows into <code>quarantine/</code> with raw payload and verifies pre-dedup row-count reconciliation.</li>
-          <li>Star schema in DuckDB and SQLite; CI workflow configured locally; Terraform IaC targeting <code>francecentral</code> (provisioned once to verify).</li>
+          <li>Fingerprints incoming CSVs with SHA-256 (<code>_manifest.json</code>) so reruns never double-count; routes bad rows to <code>quarantine/</code>.</li>
+          <li>Verified live on ADLS Gen2 (5 private containers), Key Vault, Azure SQL Basic, and Data Factory in <code>francecentral</code>; torn down to $0/day after screenshots.</li>
+          <li>Star schema in DuckDB and SQLite with <code>HIGH / MEDIUM / LOW</code> readmission risk tiers and 16 pre-dedup row checks.</li>
         </ul>
       </details>
     </td>
   </tr>
 </table>
 
-<p align="center"><sub>Both Azure healthcare projects are local builds; source repos are not public yet.</sub></p>
+<p align="center"><sub>Both Azure healthcare projects are verified live end-to-end (then destroyed to $0/day) and follow one patient (<code>PAT-1018</code>) from ER triage to nightly readmission analytics. Repo links target the new names ready to publish.</sub></p>
 
 <details>
   <summary><strong>More labs, scripts &amp; coursework</strong> <code>4 items</code><br /><sub>GCP load balancer lab, xdotool Kitty workspace launcher, UCS route finder, and Python data structure explorer.</sub></summary>
@@ -292,16 +292,16 @@
 <br />
 
 <details>
-  <summary><strong>Build roadmap: 4 shipped, 3 up next</strong> <code>57% complete</code><br /><sub>Track what is already running locally vs what is deploying publicly next.</sub></summary>
+  <summary><strong>Build roadmap: 5 shipped, 2 up next</strong> <code>71% complete</code><br /><sub>Track what is already verified live vs what is deploying publicly next.</sub></summary>
   <br />
   <ul>
     <li>✅ Publish a documented Python automation project (<code>File-Organizer-Script-MintOS-</code>)</li>
-    <li>✅ Build a Python and SQL pipeline with data-quality checks (local, Medallion ELT)</li>
-    <li>✅ Containerize a streaming pipeline with Docker (local, FHIR DLQ)</li>
-    <li>✅ Configure local CI workflows and Terraform IaC templates</li>
-    <li>⬜ Publish both Azure healthcare pipelines to public GitHub repos</li>
+    <li>✅ Build a Python and SQL pipeline with data-quality checks (<code>azure-hospital-readmission-analytics</code>)</li>
+    <li>✅ Containerize and live-test a streaming pipeline on Azure (<code>azure-er-vitals-monitor</code>)</li>
+    <li>✅ Configure CI workflows, Terraform IaC templates, and $10 / $25 / $50 cost guards</li>
+    <li>✅ Connect live monitoring alerts and verify end-to-end Azure runs (then tear down to $0/day)</li>
+    <li>⬜ Push both renamed Azure healthcare pipelines to public GitHub repos</li>
     <li>⬜ Deploy an end-to-end pipeline into Google Cloud and BigQuery</li>
-    <li>⬜ Connect live monitoring alerts to deployed cloud runs</li>
   </ul>
 </details>
 
