@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="864" height="318" viewBox="0 0 864 318" role="img" aria-label="Animated Kitty terminal showing Malik Snell's current role, education, and Linux setup">
   <defs>
     <filter id="term-shadow" x="-5%" y="-8%" width="110%" height="122%">
-      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#090d0f" flood-opacity="0.55"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0b0a10" flood-opacity="0.55"/>
     </filter>
     <clipPath id="term-clip">
       <rect x="12" y="10" width="840" height="296" rx="16"/>
     </clipPath>
     <pattern id="dot-grid" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="11" cy="11" r="0.85" fill="#212c31" fill-opacity="0.55"/>
+      <circle cx="11" cy="11" r="0.85" fill="#313244" fill-opacity="0.55"/>
     </pattern>
     <linearGradient id="scanline-grad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#52d1a0" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#52d1a0" stop-opacity="0.045"/>
-      <stop offset="100%" stop-color="#52d1a0" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#cba6f7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#cba6f7" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#cba6f7" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <style>
@@ -105,70 +105,70 @@
   </style>
 
   <!-- Shadowed outer frame -->
-  <rect x="12" y="10" width="840" height="296" rx="16" fill="#0e1316" filter="url(#term-shadow)"/>
+  <rect x="12" y="10" width="840" height="296" rx="16" fill="#11111b" filter="url(#term-shadow)"/>
 
   <!-- Clipped interior: titlebar, dot grid, scanline -->
   <g clip-path="url(#term-clip)">
     <rect x="12" y="52" width="840" height="254" fill="url(#dot-grid)"/>
     <rect x="12" y="52" width="840" height="44" fill="url(#scanline-grad)" class="scan"/>
-    <rect x="12" y="10" width="840" height="42" fill="#12181b"/>
-    <line x1="12" y1="52" x2="852" y2="52" stroke="#212c31" stroke-width="1"/>
+    <rect x="12" y="10" width="840" height="42" fill="#161522"/>
+    <line x1="12" y1="52" x2="852" y2="52" stroke="#313244" stroke-width="1"/>
   </g>
 
   <!-- Crisp frame border -->
-  <rect x="12" y="10" width="840" height="296" rx="16" fill="none" stroke="#2f3e45" stroke-width="1.5"/>
+  <rect x="12" y="10" width="840" height="296" rx="16" fill="none" stroke="#45475a" stroke-width="1.5"/>
 
   <!-- Window controls -->
-  <circle cx="36" cy="31" r="5.5" fill="#e36d70"/>
-  <circle cx="55" cy="31" r="5.5" fill="#f0c97a"/>
-  <circle cx="74" cy="31" r="5.5" fill="#6ee7b7"/>
-  <text x="432" y="35.5" text-anchor="middle" fill="#9bb0a8" font-size="12.5" class="mono">kitty · malik@mint: ~</text>
+  <circle cx="36" cy="31" r="5.5" fill="#f38ba8"/>
+  <circle cx="55" cy="31" r="5.5" fill="#f9e2af"/>
+  <circle cx="74" cy="31" r="5.5" fill="#b4befe"/>
+  <text x="432" y="35.5" text-anchor="middle" fill="#a6adc8" font-size="12.5" class="mono">kitty · malik@mint: ~</text>
 
   <!-- Live status pill -->
-  <rect x="766" y="20" width="66" height="22" rx="11" fill="#090d0f" stroke="#212c31" stroke-width="1"/>
-  <circle cx="782" cy="31" r="3.4" fill="#6ee7b7" class="live-dot"/>
-  <text x="807" y="34.5" text-anchor="middle" fill="#6ee7b7" font-size="11" class="mono">live</text>
+  <rect x="766" y="20" width="66" height="22" rx="11" fill="#0b0a10" stroke="#313244" stroke-width="1"/>
+  <circle cx="782" cy="31" r="3.4" fill="#b4befe" class="live-dot"/>
+  <text x="807" y="34.5" text-anchor="middle" fill="#b4befe" font-size="11" class="mono">live</text>
 
   <!-- Terminal body (balanced 32px top/bottom padding, pixel-locked x coords) -->
   <g font-size="13.5" class="mono">
-    <text x="42" y="92" class="line l1"><tspan fill="#6ee7b7" font-weight="700">malik@mint</tspan><tspan fill="#e8eee9">:</tspan><tspan fill="#52d1a0" font-weight="700">~</tspan><tspan fill="#e8eee9">$ cat whoami.txt</tspan></text>
+    <text x="42" y="92" class="line l1"><tspan fill="#b4befe" font-weight="700">malik@mint</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#cba6f7" font-weight="700">~</tspan><tspan fill="#cdd6f4">$ cat whoami.txt</tspan></text>
 
     <g class="line l2">
-      <text x="42" y="122" fill="#62b6d9">name</text>
-      <text x="152" y="122" fill="#697e87">:</text>
-      <text x="170" y="122"><tspan fill="#e8eee9">Malik Snell</tspan><tspan fill="#9bb0a8"> · San Bernardino, CA</tspan></text>
+      <text x="42" y="122" fill="#89b4fa">name</text>
+      <text x="152" y="122" fill="#6c7086">:</text>
+      <text x="170" y="122"><tspan fill="#cdd6f4">Malik Snell</tspan><tspan fill="#a6adc8"> · San Bernardino, CA</tspan></text>
     </g>
 
     <g class="line l3">
-      <text x="42" y="147" fill="#62b6d9">school</text>
-      <text x="152" y="147" fill="#697e87">:</text>
-      <text x="170" y="147"><tspan fill="#e8eee9">CSUSB</tspan><tspan fill="#9bb0a8"> · Systems Admin + Data Science · May 2028</tspan></text>
+      <text x="42" y="147" fill="#89b4fa">school</text>
+      <text x="152" y="147" fill="#6c7086">:</text>
+      <text x="170" y="147"><tspan fill="#cdd6f4">CSUSB</tspan><tspan fill="#a6adc8"> · Systems Admin + Data Science · May 2028</tspan></text>
     </g>
 
     <g class="line l4">
-      <text x="42" y="172" fill="#62b6d9">day_job</text>
-      <text x="152" y="172" fill="#697e87">:</text>
-      <text x="170" y="172"><tspan fill="#f0c97a">San Bernardino County</tspan><tspan fill="#9bb0a8"> (Technology Intern, HR / SPARK)</tspan></text>
+      <text x="42" y="172" fill="#89b4fa">day_job</text>
+      <text x="152" y="172" fill="#6c7086">:</text>
+      <text x="170" y="172"><tspan fill="#f9e2af">San Bernardino County</tspan><tspan fill="#a6adc8"> (Technology Intern, HR / SPARK)</tspan></text>
     </g>
 
     <g class="line l5">
-      <text x="42" y="197" fill="#62b6d9">focus</text>
-      <text x="152" y="197" fill="#697e87">:</text>
-      <text x="170" y="197" fill="#e8eee9">Data engineering, cloud infra &amp; Linux automation</text>
+      <text x="42" y="197" fill="#89b4fa">focus</text>
+      <text x="152" y="197" fill="#6c7086">:</text>
+      <text x="170" y="197" fill="#cdd6f4">Data engineering, cloud pipelines &amp; automation</text>
     </g>
 
     <g class="line l6">
-      <text x="42" y="222" fill="#62b6d9">daily_box</text>
-      <text x="152" y="222" fill="#697e87">:</text>
-      <text x="170" y="222"><tspan fill="#e08e55">Linux Mint</tspan><tspan fill="#e8eee9">, Kitty, xdotool, btop, Bash, Python, SQL</tspan></text>
+      <text x="42" y="222" fill="#89b4fa">daily_box</text>
+      <text x="152" y="222" fill="#6c7086">:</text>
+      <text x="170" y="222"><tspan fill="#fab387">Linux Mint</tspan><tspan fill="#cdd6f4">, Kitty, xdotool, btop, Bash, Python, SQL</tspan></text>
     </g>
 
     <g class="line l7">
-      <text x="42" y="247" fill="#e5a95c">current_vow</text>
-      <text x="152" y="247" fill="#697e87">:</text>
-      <text x="170" y="247" fill="#e36d70" font-weight="700">"Anything BUT learning C++"</text>
+      <text x="42" y="247" fill="#f5c2e7">current_vow</text>
+      <text x="152" y="247" fill="#6c7086">:</text>
+      <text x="170" y="247" fill="#f38ba8" font-weight="700">"Anything BUT learning C++"</text>
     </g>
 
-    <text x="42" y="276" class="line l8"><tspan fill="#6ee7b7" font-weight="700">malik@mint</tspan><tspan fill="#e8eee9">:</tspan><tspan fill="#52d1a0" font-weight="700">~</tspan><tspan fill="#e8eee9">$ </tspan><tspan fill="#52d1a0" class="cursor">█</tspan></text>
+    <text x="42" y="276" class="line l8"><tspan fill="#b4befe" font-weight="700">malik@mint</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#cba6f7" font-weight="700">~</tspan><tspan fill="#cdd6f4">$ </tspan><tspan fill="#cba6f7" class="cursor">█</tspan></text>
   </g>
 </svg>

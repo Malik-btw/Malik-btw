@@ -6,8 +6,8 @@
     <clipPath id="tile4-clip"><rect x="651" y="10" width="201" height="86" rx="14"/></clipPath>
     <clipPath id="prog-clip"><rect x="671" y="74" width="138" height="6" rx="3"/></clipPath>
     <linearGradient id="prog-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f0c97a"/>
-      <stop offset="100%" stop-color="#6ee7b7"/>
+      <stop offset="0%" stop-color="#f9e2af"/>
+      <stop offset="100%" stop-color="#b4befe"/>
     </linearGradient>
   </defs>
   <style>
@@ -34,46 +34,46 @@
 
   <!-- Tile 1: Spotify -->
   <g>
-    <rect x="12" y="10" width="200" height="86" rx="14" fill="#12181b" stroke="#212c31" stroke-width="1.4"/>
+    <rect x="12" y="10" width="200" height="86" rx="14" fill="#161522" stroke="#313244" stroke-width="1.4"/>
     <g clip-path="url(#tile1-clip)">
-      <rect x="12" y="10" width="200" height="3" fill="#6ee7b7"/>
+      <rect x="12" y="10" width="200" height="3" fill="#b4befe"/>
     </g>
-    <text x="32" y="34" fill="#697e87" font-size="10.5" letter-spacing="1.2" class="mono">SPOTIFY TRACKS</text>
-    <text x="32" y="64" fill="#6ee7b7" font-size="25" font-weight="800" class="sans">90,920</text>
-    <text x="32" y="82" fill="#9bb0a8" font-size="11" class="mono">9.75 MAE · 114 genres</text>
+    <text x="32" y="34" fill="#6c7086" font-size="10.5" letter-spacing="1.2" class="mono">SPOTIFY TRACKS</text>
+    <text x="32" y="64" fill="#b4befe" font-size="25" font-weight="800" class="sans">90,920</text>
+    <text x="32" y="82" fill="#a6adc8" font-size="11" class="mono">9.75 MAE · 114 genres</text>
   </g>
 
   <!-- Tile 2: JCI -->
   <g>
-    <rect x="225" y="10" width="200" height="86" rx="14" fill="#12181b" stroke="#212c31" stroke-width="1.4"/>
+    <rect x="225" y="10" width="200" height="86" rx="14" fill="#161522" stroke="#313244" stroke-width="1.4"/>
     <g clip-path="url(#tile2-clip)">
-      <rect x="225" y="10" width="200" height="3" fill="#52d1a0"/>
+      <rect x="225" y="10" width="200" height="3" fill="#cba6f7"/>
     </g>
-    <text x="245" y="34" fill="#697e87" font-size="10.5" letter-spacing="1.2" class="mono">JOHNSON CONTROLS</text>
-    <text x="245" y="64" fill="#52d1a0" font-size="24" font-weight="800" class="sans">569 -&gt; 110</text>
-    <text x="245" y="82" fill="#9bb0a8" font-size="11" class="mono">102 matched accounts</text>
+    <text x="245" y="34" fill="#6c7086" font-size="10.5" letter-spacing="1.2" class="mono">JOHNSON CONTROLS</text>
+    <text x="245" y="64" fill="#cba6f7" font-size="24" font-weight="800" class="sans">569 -&gt; 110</text>
+    <text x="245" y="82" fill="#a6adc8" font-size="11" class="mono">102 matched accounts</text>
   </g>
 
   <!-- Tile 3: Credentials -->
   <g>
-    <rect x="438" y="10" width="200" height="86" rx="14" fill="#12181b" stroke="#212c31" stroke-width="1.4"/>
+    <rect x="438" y="10" width="200" height="86" rx="14" fill="#161522" stroke="#313244" stroke-width="1.4"/>
     <g clip-path="url(#tile3-clip)">
-      <rect x="438" y="10" width="200" height="3" fill="#e5a95c"/>
+      <rect x="438" y="10" width="200" height="3" fill="#f5c2e7"/>
     </g>
-    <text x="458" y="34" fill="#697e87" font-size="10.5" letter-spacing="1.2" class="mono">CREDENTIALS</text>
-    <text x="458" y="64" fill="#e5a95c" font-size="25" font-weight="800" class="sans">10</text>
-    <text x="458" y="82" fill="#9bb0a8" font-size="11" class="mono">Cisco · LF · GCP · Esri</text>
+    <text x="458" y="34" fill="#6c7086" font-size="10.5" letter-spacing="1.2" class="mono">CREDENTIALS</text>
+    <text x="458" y="64" fill="#f5c2e7" font-size="25" font-weight="800" class="sans">10</text>
+    <text x="458" y="82" fill="#a6adc8" font-size="11" class="mono">Cisco · LF · GCP · Esri</text>
   </g>
 
   <!-- Tile 4: Roadmap -->
   <g>
-    <rect x="651" y="10" width="201" height="86" rx="14" fill="#12181b" stroke="#212c31" stroke-width="1.4"/>
+    <rect x="651" y="10" width="201" height="86" rx="14" fill="#161522" stroke="#313244" stroke-width="1.4"/>
     <g clip-path="url(#tile4-clip)">
-      <rect x="651" y="10" width="201" height="3" fill="#f0c97a"/>
+      <rect x="651" y="10" width="201" height="3" fill="#f9e2af"/>
     </g>
-    <text x="671" y="34" fill="#697e87" font-size="10.5" letter-spacing="1.2" class="mono">BUILD ROADMAP</text>
-    <text x="671" y="64" fill="#f0c97a" font-size="25" font-weight="800" class="sans">6 / 7</text>
-    <rect x="671" y="74" width="161" height="6" rx="3" fill="#212c31"/>
+    <text x="671" y="34" fill="#6c7086" font-size="10.5" letter-spacing="1.2" class="mono">BUILD ROADMAP</text>
+    <text x="671" y="64" fill="#f9e2af" font-size="25" font-weight="800" class="sans">6 / 7</text>
+    <rect x="671" y="74" width="161" height="6" rx="3" fill="#313244"/>
     <g clip-path="url(#prog-clip)">
       <rect x="671" y="74" width="138" height="6" fill="url(#prog-grad)" class="bar-fill"/>
     </g>

@@ -1,39 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="864" height="216" viewBox="0 0 864 216" role="img" aria-label="Malik Snell: Cloud Engineering, Data Pipelines, and Linux Automation">
   <defs>
     <filter id="card-shadow" x="-5%" y="-10%" width="110%" height="126%">
-      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#090d0f" flood-opacity="0.55"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0b0a10" flood-opacity="0.55"/>
     </filter>
     <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090d0f"/>
-      <stop offset="52%" stop-color="#12181b"/>
-      <stop offset="100%" stop-color="#0e1316"/>
+      <stop offset="0%" stop-color="#0b0a10"/>
+      <stop offset="52%" stop-color="#161522"/>
+      <stop offset="100%" stop-color="#11111b"/>
     </linearGradient>
     <linearGradient id="top-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#52d1a0" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#52d1a0" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#e5a95c" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#cba6f7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#cba6f7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f5c2e7" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="title-grad" x1="0%" y1="0%" x2="200%" y2="0%">
-      <stop offset="0%" stop-color="#e8eee9"/>
-      <stop offset="30%" stop-color="#52d1a0"/>
-      <stop offset="55%" stop-color="#e5a95c"/>
-      <stop offset="78%" stop-color="#62b6d9"/>
-      <stop offset="100%" stop-color="#e8eee9"/>
+      <stop offset="0%" stop-color="#cdd6f4"/>
+      <stop offset="30%" stop-color="#cba6f7"/>
+      <stop offset="55%" stop-color="#f5c2e7"/>
+      <stop offset="78%" stop-color="#89b4fa"/>
+      <stop offset="100%" stop-color="#cdd6f4"/>
     </linearGradient>
     <radialGradient id="orb-blue" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#52d1a0" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#52d1a0" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#cba6f7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#cba6f7" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="orb-mauve" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#e5a95c" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#e5a95c" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#f5c2e7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f5c2e7" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="orb-sky" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#62b6d9" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#62b6d9" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#89b4fa" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#89b4fa" stop-opacity="0"/>
     </radialGradient>
     <pattern id="bg-grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#2f3e45" stroke-width="0.6" stroke-opacity="0.32"/>
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#45475a" stroke-width="0.6" stroke-opacity="0.32"/>
     </pattern>
     <radialGradient id="grid-fade" cx="50%" cy="50%" r="55%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.85"/>
@@ -134,27 +134,27 @@
   </g>
 
   <!-- Crisp border -->
-  <rect x="12" y="10" width="840" height="194" rx="18" fill="none" stroke="#212c31" stroke-width="1.5"/>
+  <rect x="12" y="10" width="840" height="194" rx="18" fill="none" stroke="#313244" stroke-width="1.5"/>
 
   <!-- Eyebrow -->
   <g>
-    <text x="432" y="56" text-anchor="middle" fill="#9bb0a8" font-size="11.5" letter-spacing="1.8" class="mono">SAN BERNARDINO, CA  ·  CSUSB  ·  EXPECTED MAY 2028</text>
+    <text x="432" y="56" text-anchor="middle" fill="#a6adc8" font-size="11.5" letter-spacing="1.8" class="mono">SAN BERNARDINO, CA  ·  CSUSB  ·  EXPECTED MAY 2028</text>
   </g>
 
   <!-- Name title with subtle sheen -->
   <text x="432" y="108" text-anchor="middle" fill="url(#title-grad)" font-size="46" font-weight="800" letter-spacing="-0.8" class="sans">Malik Snell</text>
 
   <!-- Cycling 3-line subtitle -->
-  <g font-size="14.5" fill="#c2cfc9" class="sans">
-    <text x="432" y="138" text-anchor="middle" class="sub-1">Cloud Engineering · Data Pipelines · Linux Automation</text>
-    <text x="432" y="138" text-anchor="middle" class="sub-2">Validating messy operational records before dashboards break</text>
-    <text x="432" y="138" text-anchor="middle" class="sub-3">Technology Intern @ San Bernardino County HR / SPARK</text>
+  <g font-size="14.5" fill="#bac2de" class="sans">
+    <text x="432" y="138" text-anchor="middle" class="sub-1">Data Engineering · Cloud Pipelines · Linux Automation</text>
+    <text x="432" y="138" text-anchor="middle" class="sub-2">Python, SQL, Azure, dbt, and Terraform on a student budget</text>
+    <text x="432" y="138" text-anchor="middle" class="sub-3">Technology Intern @ San Bernardino County HR (SPARK)</text>
   </g>
 
   <!-- Status pill -->
   <g>
-    <rect x="291" y="156" width="282" height="26" rx="13" fill="#12181b" fill-opacity="0.92" stroke="#212c31" stroke-width="1.2"/>
-    <circle cx="312" cy="169" r="3.6" fill="#6ee7b7" class="pill-dot"/>
-    <text x="441" y="173" text-anchor="middle" fill="#e8eee9" font-size="11.2" letter-spacing="0.25" class="mono">open to summer 2027 internships</text>
+    <rect x="278" y="156" width="308" height="26" rx="13" fill="#161522" fill-opacity="0.92" stroke="#313244" stroke-width="1.2"/>
+    <circle cx="299" cy="169" r="3.6" fill="#b4befe" class="pill-dot"/>
+    <text x="441" y="173" text-anchor="middle" fill="#cdd6f4" font-size="11" letter-spacing="0.2" class="mono">seeking data eng &amp; automation roles</text>
   </g>
 </svg>
