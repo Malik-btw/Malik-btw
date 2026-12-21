@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/telemetry-strip.svg" width="100%" alt="Verified metrics: 90,920 Spotify tracks, 569 to 110 Johnson Controls prospects, 10 credentials, and 5 of 7 roadmap milestones complete" />
+  <img src="./assets/telemetry-strip.svg" width="100%" alt="Verified metrics: 90,920 Spotify tracks, 569 to 110 Johnson Controls prospects, 10 credentials, and 6 of 7 roadmap milestones complete" />
 </p>
 
 <details>
@@ -158,7 +158,7 @@
   </tr>
 </table>
 
-<p align="center"><sub>Both Azure healthcare projects are verified live end-to-end (then destroyed to $0/day) and follow one patient (<code>PAT-1018</code>) from ER triage to nightly readmission analytics. Repo links target the new names ready to publish.</sub></p>
+<p align="center"><sub>Both Azure healthcare projects are public, CI-green, verified live end-to-end (then destroyed to $0/day), and follow one patient (<code>PAT-1018</code>) from ER triage to nightly readmission analytics.</sub></p>
 
 <details>
   <summary><strong>More labs, scripts &amp; coursework</strong> <code>4 items</code><br /><sub>GCP load balancer lab, xdotool Kitty workspace launcher, UCS route finder, and Python data structure explorer.</sub></summary>
@@ -292,7 +292,7 @@
 <br />
 
 <details>
-  <summary><strong>Build roadmap: 5 shipped, 2 up next</strong> <code>71% complete</code><br /><sub>Track what is already verified live vs what is deploying publicly next.</sub></summary>
+  <summary><strong>Build roadmap: 6 shipped, 1 up next</strong> <code>86% complete</code><br /><sub>Track what is already live on GitHub vs what is deploying next.</sub></summary>
   <br />
   <ul>
     <li>✅ Publish a documented Python automation project (<code>File-Organizer-Script-MintOS-</code>)</li>
@@ -300,7 +300,7 @@
     <li>✅ Containerize and live-test a streaming pipeline on Azure (<code>azure-er-vitals-monitor</code>)</li>
     <li>✅ Configure CI workflows, Terraform IaC templates, and $10 / $25 / $50 cost guards</li>
     <li>✅ Connect live monitoring alerts and verify end-to-end Azure runs (then tear down to $0/day)</li>
-    <li>⬜ Push both renamed Azure healthcare pipelines to public GitHub repos</li>
+    <li>✅ Push both renamed Azure healthcare pipelines to public GitHub repos</li>
     <li>⬜ Deploy an end-to-end pipeline into Google Cloud and BigQuery</li>
   </ul>
 </details>

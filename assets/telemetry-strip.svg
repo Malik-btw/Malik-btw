@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="864" height="106" viewBox="0 0 864 106" role="img" aria-label="Verified project metrics: 90,920 Spotify tracks, 569 to 110 JCI prospects, 10 credentials, and 5 of 7 roadmap milestones complete">
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="106" viewBox="0 0 864 106" role="img" aria-label="Verified project metrics: 90,920 Spotify tracks, 569 to 110 JCI prospects, 10 credentials, and 6 of 7 roadmap milestones complete">
   <defs>
     <clipPath id="tile1-clip"><rect x="12" y="10" width="200" height="86" rx="14"/></clipPath>
     <clipPath id="tile2-clip"><rect x="225" y="10" width="200" height="86" rx="14"/></clipPath>
     <clipPath id="tile3-clip"><rect x="438" y="10" width="200" height="86" rx="14"/></clipPath>
     <clipPath id="tile4-clip"><rect x="651" y="10" width="201" height="86" rx="14"/></clipPath>
-    <clipPath id="prog-clip"><rect x="671" y="74" width="115" height="6" rx="3"/></clipPath>
+    <clipPath id="prog-clip"><rect x="671" y="74" width="138" height="6" rx="3"/></clipPath>
     <linearGradient id="prog-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#f0c97a"/>
       <stop offset="100%" stop-color="#6ee7b7"/>
@@ -21,7 +21,7 @@
       animation: fillBar 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
     @keyframes fillBar {
-      0%   { transform: translateX(-115px); }
+      0%   { transform: translateX(-138px); }
       100% { transform: translateX(0px); }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -72,10 +72,10 @@
       <rect x="651" y="10" width="201" height="3" fill="#f0c97a"/>
     </g>
     <text x="671" y="34" fill="#697e87" font-size="10.5" letter-spacing="1.2" class="mono">BUILD ROADMAP</text>
-    <text x="671" y="64" fill="#f0c97a" font-size="25" font-weight="800" class="sans">5 / 7</text>
+    <text x="671" y="64" fill="#f0c97a" font-size="25" font-weight="800" class="sans">6 / 7</text>
     <rect x="671" y="74" width="161" height="6" rx="3" fill="#212c31"/>
     <g clip-path="url(#prog-clip)">
-      <rect x="671" y="74" width="115" height="6" fill="url(#prog-grad)" class="bar-fill"/>
+      <rect x="671" y="74" width="138" height="6" fill="url(#prog-grad)" class="bar-fill"/>
     </g>
   </g>
 </svg>
